@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<title>一根一塊錢</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="preload" href="hz.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="s_1996.webp" as="image">
+<meta name="description" content="小時候幫媽媽拔白頭髮，一根一塊錢。從 1996 年拔到今天，四分鐘，點開就能玩。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://swivelchairgames.github.io/nickel/"><meta property="og:title" content="一根一塊錢"><meta property="og:description" content="小時候幫媽媽拔白頭髮，一根一塊錢。從 1996 年拔到今天，四分鐘，點開就能玩。"><meta property="og:image" content="https://swivelchairgames.github.io/nickel/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://swivelchairgames.github.io/nickel/">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#120d0b">
+<style>
+@font-face{font-family:Hand;font-weight:700;src:url(hp.woff2) format('woff2');font-display:block;unicode-range:U+ff01,U+ff0c,U+ff1a-ff1b,U+ff1f}
+@font-face{font-family:Hand;font-weight:700;src:url(hl.woff2) format('woff2');font-display:block;unicode-range:U+21-7e,U+a0-a5,U+a7-132,U+134-17e,U+2013-2014,U+2018-2019,U+201c-201d,U+2026}
+@font-face{font-family:Hand;font-weight:700;src:url(hz.woff2) format('woff2');font-display:block;unicode-range:U+3000-3002,U+4e00,U+4e09-4e0b,U+4e0d,U+4e1f,U+4e2d,U+4e45,U+4e5f,U+4e86,U+4e8b-4e8c,U+4e94,U+4ec0,U+4eca,U+4ed6,U+4ed8,U+4ee5,U+4f4f,U+4f5c,U+4f60,U+4f86,U+4fbf,U+4fc2,U+500b,U+5012,U+5019,U+5047,U+50b3,U+5148,U+5169,U+516d,U+5176,U+518d,U+51b0,U+51b7,U+51fa,U+5206-5207,U+521d,U+5225,U+5230,U+524d,U+525b,U+52d5,U+5305,U+5341,U+5343,U+5348,U+53bb,U+53c8,U+53cb,U+53ea-53eb,U+5403,U+5427,U+5435,U+5462,U+54a6,U+54ea,U+5509,U+5537,U+554a,U+554f,U+5566,U+5582,U+5594,U+55ce,U+55ef,U+5653,U+5668,U+56db,U+56de,U+5716,U+5728,U+5750,U+584a,U+588a,U+58c1,U+590f,U+5916,U+591a,U+5920,U+5927,U+5929-592a,U+5979,U+597d,U+59cb,U+5abd,U+5b50,U+5b58,U+5b83,U+5b8c,U+5b9c,U+5bb6,U+5c0f,U+5c31,U+5de5,U+5e36,U+5e6b,U+5e74,U+5e7e,U+5ea6,U+5f71,U+5f80,U+5f97,U+5f9e,U+5fc3,U+5fd9,U+5feb,U+600e,U+6015,U+610f,U+6162,U+61c9,U+6210-6211,U+622a,U+6232,U+623f,U+624b,U+624d,U+6253,U+6263,U+627e,U+628a,U+62c9,U+62d4,U+62ff,U+6307,U+6309,U+634f,U+63a5,U+63a7,U+64a5,U+653e,U+6545,U+6587,U+65e5,U+65e9,U+660e,U+661f,U+6628,U+662f,U+6642,U+665a,U+66f4,U+6700,U+6703,U+6708-6709,U+670b,U+670d,U+671f,U+672b-672c,U+679c,U+67d3,U+6839,U+684c,U+68b3,U+6905,U+6a23,U+6a5f,U+6b21,U+6b72,U+6bcd,U+6bd4,U+6c34,U+6c92,U+6d17,U+6e6f,U+7167,U+71d9,U+7238,U+7247,U+734e,U+73ed,U+73fe,U+751f,U+7528,U+7576,U+7626,U+767c-767d,U+7684,U+76f4,U+770b,U+771f,U+773c,U+775b,U+7761,U+79cb,U+7a7a,U+7a7f,U+7b2c,U+7b49,U+7b97,U+7bb1,U+7bc0,U+7d04,U+7d19,U+7d66,U+7e41,U+8003,U+8072,U+80d6,U+80fd,U+8212,U+82e6,U+83dc,U+842c,U+8457,U+85cf,U+885b,U+888b,U+88dd,U+88e1,U+88fd,U+8907,U+8981,U+89aa,U+8a00,U+8a66,U+8a72,U+8a9e,U+8aaa,U+8b1b,U+8b9a,U+8ca1,U+8cb7,U+8cbc,U+8d70,U+8d77,U+8d95,U+8def,U+8eca,U+8f03,U+8f9b,U+8fd1,U+9019,U+901f,U+9031,U+904a,U+904e,U+9059,U+9084,U+90a3,U+90fd,U+9192,U+9322,U+9577,U+9589,U+958b,U+9593,U+95dc,U+963f,U+966a,U+9694,U+96a8,U+96de,U+9762,U+97f3,U+982d,U+98ef,U+9ad4,U+9aee,U+9ebc,U+9ed1,U+9ede}
+@font-face{font-family:HandJ;font-weight:700;src:url(kl.woff2) format('woff2');font-display:block;unicode-range:U+21-7e,U+a0-a5,U+a7-132,U+134-17e,U+2013-2014,U+2018-2019,U+201c-201d,U+2026}
+@font-face{font-family:HandJ;font-weight:700;src:url(kj.woff2) format('woff2');font-display:block;unicode-range:U+3000-3002,U+300c-300d,U+3042,U+3044,U+3046,U+3048,U+304a-304d,U+304f,U+3051-305d,U+305f-3061,U+3063-3071,U+3076,U+3078-3079,U+307b,U+307e-3084,U+3086-308d,U+308f,U+3092-3093,U+30a3,U+30ab,U+30af,U+30b2-30b3,U+30b7,U+30b9,U+30c3,U+30c6,U+30c8,U+30d1,U+30d4,U+30d7,U+30da,U+30de,U+30e0,U+30e2,U+30e5,U+30e7,U+30ea,U+30f3,U+30fc,U+4e00,U+4e07,U+4e09,U+4e2d,U+4e8b-4e8c,U+4e94,U+4eba,U+4eca,U+4ed5,U+4f11,U+4f55,U+4fdd,U+50cf,U+5165,U+516d,U+5186,U+51b7,U+5206-5207,U+524d,U+52d5,U+5341,U+5348,U+53d6,U+53f0,U+540c,U+56db,U+56de,U+571f,U+590f,U+591a,U+5927,U+592a,U+5965,U+5b50,U+5b58,U+5bb6,U+5bd2,U+5bdd,U+5c0f,U+5c11,U+5c4b,U+5e30,U+5e73-5e74,U+5ea6,U+5eab,U+5f15,U+5f8c,U+5fd9,U+624b,U+6255,U+62bc-62bd,U+6301,U+6307,U+6368,U+6587,U+65e5,U+65e9,U+6614,U+6642,U+66dc,U+6708,U+6728,U+672b-672c,U+6765,U+67d3,U+697d,U+6b21,U+6b63,U+6b73,U+6bcd,U+6bdb,U+6c17,U+6c34,U+6d17,U+6e1b,U+6e90,U+706b,U+7236,U+751f,U+753b,U+75b2,U+767d-767e,U+76ee,U+7701,U+7740,U+77e5,U+79c1,U+7d42,U+7e41,U+805e,U+8535,U+884c,U+888b,U+898b,U+899a,U+8a00,U+8a71,U+8a9e,U+8cb7,U+8cbc,U+8d77,U+8db3,U+8e0f,U+8eca,U+8fd1,U+8ffd,U+9001,U+9031,U+9078,U+90e8,U+91d1,U+9577,U+9593,U+96a3,U+96fb,U+9762,U+97f3,U+9810,U+983c,U+984d,U+98df,U+9ad4,U+9ad8,U+9aea,U+9ed2,U+ff01,U+ff0c,U+ff1f}
+
+/* A photograph that moves. Everything written on it is either a film subtitle or somebody's handwriting. */
+:root{--t:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px);--l:env(safe-area-inset-left,0px);--r:env(safe-area-inset-right,0px);--f:Hand,"PingFang TC","Microsoft JhengHei",serif;--ink:#26231f;--paper:#f6f1e3}
+:root:lang(ja){--f:HandJ,Hand,"Hiragino Mincho ProN",serif}
+*{box-sizing:border-box;margin:0;min-width:0;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html,body{height:100%;overflow:hidden;background:#120d0b;overscroll-behavior:none}
+body{font:700 18px/1.5 var(--f);color:#fff8ea;font-synthesis:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none}
+:root:lang(ja) body{word-break:auto-phrase}
+:root:lang(zh) :is(#say,#cap,#tip,#end p){word-break:keep-all;overflow-wrap:anywhere}
+#c,#fx{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#c{cursor:grab}#c:active{cursor:grabbing}
+#fx{pointer-events:none;z-index:4}
+button,textarea{font:inherit;color:inherit;border:0;padding:0;background:none;border-radius:0}
+button,.bt{cursor:pointer;touch-action:manipulation}
+button:focus-visible,a:focus-visible{outline:3px solid #ffd98a;outline-offset:3px;border-radius:8px}
+#h1{position:absolute;opacity:0;pointer-events:none;font-size:1px}
+svg{display:block}
+#load{position:fixed;inset:0;background:#120d0b;z-index:20;display:grid;place-items:center}
+#load i{width:min(46vw,200px);height:3px;border-radius:3px;background:linear-gradient(90deg,#fff0,#f4efe4,#fff0);animation:ld 1.5s ease-in-out infinite}
+@keyframes ld{0%,100%{transform:scaleX(.35);opacity:.35}50%{transform:none;opacity:1}}
+.wait>:not(#load){visibility:hidden}
+#top{position:fixed;right:calc(var(--r) + 8px);top:calc(var(--t) + 8px);display:flex;z-index:6}
+.ib{width:46px;height:46px;display:grid;place-items:center}
+.ib svg{width:25px;height:25px;fill:none;stroke:#fff8ea;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px #000b)}
+/* ---- the first screen */
+#ttl{position:fixed;left:50%;top:42%;z-index:3;pointer-events:none;opacity:0;transition:opacity .7s;font-weight:700;line-height:1.12;white-space:nowrap;text-shadow:0 2px 14px #000a}
+#ttl.on{opacity:1}
+#ttl.cj{font-size:min(27vw,17vh,190px);transform:translateX(-50%)}
+#ttl.cj i{font-style:normal;color:#0000;text-shadow:none}
+#ttl.la{font-size:min(15.5vw,12vh,120px);transform:translateX(-50%);line-height:1.2}
+#ttl u{text-decoration:none;display:inline-block}
+#cont{position:fixed;left:0;right:0;bottom:calc(var(--b) + 26px);display:flex;justify-content:center;z-index:5}
+#cont button{padding:12px 20px;font-size:19px;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;text-shadow:0 1px 6px #000}
+/* ---- lines */
+#cap{position:fixed;left:0;right:0;top:calc(var(--t) + 15vh);text-align:center;z-index:5;font-size:clamp(24px,7vw,40px);line-height:1.4;padding:0 26px;text-wrap:balance;white-space:pre-line;pointer-events:none;opacity:0;text-shadow:0 0 3px #000c,0 1px 3px #000c,0 0 14px #000b,0 0 34px #0009}
+.now #cap{color:#2a201a;text-shadow:0 0 4px #fffc,0 0 12px #fffb,0 0 26px #fff9}
+#cap.on{animation:cap 3.6s ease both}
+body.phone #cap{top:calc(var(--t) + 33vh)}
+#cap.big{top:0;bottom:0;display:grid;place-content:center;font-size:clamp(25px,7vw,42px);line-height:1.55}
+#cap.big.on{animation:capb .8s ease both}
+@keyframes cap{0%{opacity:0;transform:translateY(8px)}14%,74%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes capb{from{opacity:0}to{opacity:1}}
+#shade{position:fixed;inset:auto 0 0;height:46vh;background:linear-gradient(#0b070600,#0b070699 62%,#0b0706c4);z-index:2;pointer-events:none}
+#sub{position:fixed;left:0;right:0;bottom:calc(var(--b) + clamp(196px,29vh,262px));z-index:5;display:grid;justify-items:center;gap:8px;padding:0 22px;text-align:center;pointer-events:none}
+#say{font-size:clamp(22px,6.1vw,34px);line-height:1.4;text-wrap:balance;opacity:0;transition:opacity .15s;max-width:22em;min-height:1.4em;text-shadow:0 0 3px #000,0 1px 3px #000,0 0 10px #000c,0 0 22px #0009}
+#say.on{opacity:1}#say.i{color:#ffd98a}
+#tip{position:fixed;left:0;right:0;bottom:calc(var(--b) + clamp(150px,21.5vh,196px));z-index:5;text-align:center;font-size:clamp(17px,4.7vw,23px);line-height:1.4;padding:0 24px;opacity:0;transition:opacity .4s;pointer-events:none;text-shadow:0 0 3px #000,0 1px 4px #000,0 0 14px #000}
+#tip.on{opacity:.94}
+.ti #tip{bottom:calc(var(--b) + clamp(84px,14vh,132px))}
+/* ---- the calendar */
+#leaf{position:fixed;left:calc(var(--l) + 10px);bottom:calc(var(--b) + 6px);width:clamp(104px,29vw,168px);z-index:3;transform:rotate(-5deg);transform-origin:20% 90%;overflow:visible;filter:drop-shadow(0 5px 7px #0009);pointer-events:none}
+#leaf text{font-family:var(--f);font-weight:700}
+#leaf.in{animation:lin .5s cubic-bezier(.2,1.2,.4,1) both}
+@keyframes lin{from{transform:translateY(120%) rotate(6deg)}}
+#leaf.off{animation:lof .55s ease-in both}
+@keyframes lof{0%{transform:rotate(-5deg)}25%{transform:rotate(-16deg) translate(6px,-14px)}100%{transform:translate(60vw,46vh) rotate(48deg)}}
+.pn{stroke-dasharray:1;animation:pn .2s ease-out both}@keyframes pn{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+#clk{position:fixed;right:calc(var(--r) + 14px);bottom:calc(var(--b) + 18px);z-index:3;font-size:clamp(34px,10vw,56px);line-height:1;font-variant-numeric:tabular-nums;text-shadow:0 0 4px #000,0 2px 10px #000}
+#tools{position:fixed;right:calc(var(--r) + 14px);bottom:calc(var(--b) + 82px);z-index:6;display:flex;border-radius:12px;background:#0b0706a6;padding:4px}
+#tools button{width:52px;height:50px;display:grid;place-items:center;border-radius:9px;color:#fff8ea}#tools button[aria-pressed=true]{background:var(--paper);color:var(--ink)}#tools svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+#b_ok{position:fixed;right:calc(var(--r) + 14px);bottom:calc(var(--b) + 16px);z-index:6}
+.bt{display:inline-grid;place-items:center;min-height:54px;padding:9px 26px;border-radius:9px;background:var(--paper);color:var(--ink);font-weight:700;font-size:20px;line-height:1.3;text-align:center;text-decoration:none;pointer-events:auto;box-shadow:0 3px 9px #0008}
+.bt:active{transform:translateY(2px)}
+.b2{background:#0000;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.b3{background:#0000;color:inherit;box-shadow:none;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;padding:9px 14px}
+/* ---- 2020: a call */
+#call{position:fixed;inset:0;z-index:4;touch-action:none;overflow:hidden}
+#call::before{content:"";position:absolute;inset:0 0 auto;height:26vh;background:linear-gradient(#000a,#0000)}
+#call::after{content:"";position:absolute;inset:auto 0 0;height:34vh;background:linear-gradient(#0000,#000c)}
+#cn{position:absolute;left:0;right:0;top:calc(var(--t) + 26px);text-align:center;font-size:27px;z-index:2}
+#self{position:absolute;right:14px;top:calc(var(--t) + 76px);width:min(24vw,110px);border-radius:12px;box-shadow:0 0 0 2px #fff5;z-index:2}
+#hu{position:absolute;left:50%;bottom:calc(var(--b) + 28px);width:66px;height:66px;margin-left:-33px;border-radius:50%;background:#d8352c;z-index:2;display:grid;place-items:center}
+#hu svg{width:36px;height:36px;fill:#fff;transform:rotate(135deg)}
+#call i{position:absolute;width:44px;height:58px;margin:-29px -22px;border-radius:50%;background:repeating-radial-gradient(ellipse at 50% 60%,#fff2 0 1.2px,#fff0 1.2px 4px),radial-gradient(ellipse,#ffffff2e,#fff0 70%);animation:sm 6s linear both}
+@keyframes sm{0%,60%{opacity:1}100%{opacity:.25}}
+/* ---- the last page */
+#end{position:fixed;inset:0;z-index:7;display:flex;flex-direction:column;justify-content:safe center;align-items:center;gap:min(2.6vh,20px);padding:calc(var(--t) + 58px) 26px calc(var(--b) + 24px);text-align:center;overflow-y:auto;touch-action:pan-y}
+#end p{font-size:clamp(20px,5.6vw,29px);line-height:1.5;text-wrap:balance;max-width:23em;animation:capb 1.1s ease both;text-shadow:0 1px 6px #000a}
+#end .hm{font-size:clamp(28px,8.4vw,46px);line-height:1.35;color:#ffd98a}
+#end .hm+.hm{margin-top:max(-1.6vh,-12px)}
+.rows .b3{font-size:18px;padding:9px 8px}
+.rows{display:flex;flex-direction:column;gap:min(1.4vh,10px);margin-top:min(2.4vh,18px);animation:capb .9s ease both}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px}
+/* ---- small panels */
+#lay{position:fixed;inset:0;display:grid;place-items:center;background:#0009;padding:18px;overflow-y:auto;touch-action:pan-y;z-index:9}
+.card{background:var(--paper);color:var(--ink);border-radius:12px;padding:20px;width:min(100%,400px);display:grid;gap:12px;text-align:center}
+.ls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ls button{min-height:52px;border-radius:8px;font-size:19px}
+.ls button[aria-current=true]{background:var(--ink);color:var(--paper)}
+.card img{width:100%;border-radius:6px;user-select:auto;-webkit-touch-callout:default;pointer-events:auto}
+.card textarea{width:100%;padding:12px;border-radius:8px;background:#fff;user-select:text;-webkit-user-select:text;font-size:17px;resize:none}
+#toast{position:fixed;left:50%;bottom:calc(var(--b) + 92px);transform:translateX(-50%);background:var(--paper);color:var(--ink);border-radius:9px;padding:11px 20px;font-size:18px;line-height:1.35;width:max-content;max-width:88vw;text-align:center;z-index:10;animation:capb .25s both;box-shadow:0 3px 12px #0009}
+@media (orientation:landscape) and (max-height:560px){
+ #ttl{left:26%;top:50%}#ttl.cj{font-size:min(31vh,13vw);transform:translate(-50%,-50%)}#ttl.la{font-size:min(21vh,8.2vw);transform:translate(-50%,-50%)}
+ .ti #tip{left:46%;padding:0 16px;bottom:calc(var(--b) + 22px)}
+ #cap{top:calc(var(--t) + 6vh)}#sub{bottom:calc(var(--b) + 18px);padding:0 190px}#say{font-size:clamp(19px,6.6vh,27px)}
+ #tip{bottom:calc(var(--b) + 74px);font-size:clamp(16px,5vh,20px);padding:0 190px}#leaf{width:clamp(96px,32vh,130px)}
+ #end{gap:8px;padding-top:calc(var(--t) + 14px)}.rows{flex-direction:row}#end p{font-size:clamp(17px,5.4vh,22px);line-height:1.4}#end .hm{font-size:clamp(24px,8vh,34px)}#end .hm+.hm{margin-top:-8px}#self{width:80px}
+}
+@media (max-height:620px) and (orientation:portrait){#ttl{top:38%}#end{gap:9px}#end p{font-size:18px;line-height:1.42}#end .hm{font-size:26px}.bt{min-height:48px;font-size:18px}}
+@media (max-height:700px) and (orientation:portrait){#end{padding-top:calc(var(--t) + 50px);gap:10px}.rows{gap:4px;margin-top:6px}.row{gap:8px}.row .bt{font-size:17px;padding:7px 13px;min-height:48px}.row .b3{padding:7px 10px}}
+@media (orientation:landscape){#shade{height:30vh;background:linear-gradient(#0b070600,#0b070680)}}
+@media (min-width:760px) and (min-height:561px){#leaf{left:calc(var(--l) + 28px);bottom:22px}#sub{bottom:12vh}#tip{bottom:6vh}#clk{right:34px;bottom:34px}#b_ok{right:34px;bottom:34px}#tools{right:34px;bottom:104px}}
+@media (prefers-reduced-motion:reduce){#leaf.in,#leaf.off,#cap.on{animation-duration:.01s}#cap.on{animation:none;opacity:1}}
+</style>
+</head>
+<body class="wait">
+<script>window.PF={url:'https://swivelchairgames.github.io/nickel/',home:'https://swivelchairgames.github.io/'}</script>
+<canvas id="c"></canvas>
+<h1 id="h1">一根一塊錢</h1>
+<div id="load"><i></i></div>
+<div id="shade"></div>
+<div id="ttl" aria-hidden="true"></div>
+<svg id="leaf" viewBox="0 0 120 153" hidden aria-hidden="true"></svg>
+<div id="call" hidden><div id="cn"></div><canvas id="self"></canvas><div id="hu" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg></div></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="cap" aria-live="polite"></div>
+<div id="sub"><div id="say" aria-live="polite"></div></div><div id="tip"></div>
+<div id="clk" hidden></div>
+<div id="cont"></div><div id="tools" hidden></div>
+<button class="bt" id="b_ok" hidden></button>
+<div id="top"><button class="ib" id="b_lg"></button><button class="ib" id="b_sn"></button></div>
+<div id="end" hidden></div>
+<div id="lay" hidden></div><div id="toast" hidden></div>
+<script>
+const SLOT={"pop0": [0.09, 0.171], "pop1": [0.3506, 0.175], "pop2": [0.616, 0.178], "pop3": [0.8835, 0.188], "pop4": [1.1611, 0.185], "pop5": [1.4363, 0.183], "tug0": [1.7093, 0.048], "tug1": [1.8475, 0.049], "tug2": [1.986, 0.05], "ow0": [2.1256, 0.207], "ow1": [2.4221, 0.207], "comb0": [2.7187, 0.313], "comb1": [3.1212, 0.343], "comb2": [3.5546, 0.362], "comb3": [4.0064, 0.389], "comb4": [4.4857, 0.423], "comb5": [4.9983, 0.451], "wood0": [5.5392, 0.588], "wood1": [6.2169, 0.627], "wood2": [6.9341, 0.675], "wood3": [7.6995, 0.726], "pen0": [8.5159, 0.133], "pen1": [8.7387, 0.147], "pen2": [8.9754, 0.16], "pen3": [9.2254, 0.175], "pen4": [9.4908, 0.188], "pen5": [9.7692, 0.204], "coin0": [10.0633, 0.496], "coin1": [10.6489, 0.497], "coin2": [11.2357, 0.505], "coin3": [11.8312, 0.537], "tear0": [12.4582, 0.702], "tear1": [13.2502, 0.7], "flip": [14.04, 0.207], "stir": [14.3371, 0.743], "glass0": [15.17, 0.133], "glass1": [15.3934, 0.15], "glass2": [15.6338, 0.171], "call": [15.895, 1.824], "hang": [17.8093, 0.826], "ui": [18.7253, 0.22], "end": [19.0356, 2.736]},LOOP={"a0": [0.13, 10.0], "a1": [10.36, 10.0], "a2": [20.59, 10.0], "a3": [30.82, 10.0], "a4": [41.05, 10.0], "a5": [51.28, 10.0], "a6": [61.51, 10.0], "a7": [71.74, 10.0], "m": [0.13, 36.0]},ART={};
+for(const K of[CanvasRenderingContext2D,Path2D])if(!K.prototype.roundRect)K.prototype.roundRect=function(x,y,w,h,r){r=Math.min(Array.isArray(r)?r[0]:r||0,w/2,h/2);this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath()};
+const $=i=>document.getElementById(i),TAU=Math.PI*2,clamp=(v,a,b)=>v<a?a:v>b?b:v,lerp=(a,b,t)=>a+(b-a)*t,smooth=t=>{t=clamp(t,0,1);return t*t*(3-2*t)},hash=n=>{const s=Math.sin(n*127.1+311.7)*43758.5453;return s-Math.floor(s)},pick=a=>a[Math.random()*a.length|0];
+const mk=(w,h)=>{const c=document.createElement("canvas");c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c};
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;let TOUCH=matchMedia('(pointer:coarse)').matches;
+const PF=(o=>{const d={ready:null,get:k=>localStorage.getItem(k),set:(k,v)=>localStorage.setItem(k,v),ev(){},muted:()=>false,ad:null,reward:()=>false,langs:()=>navigator.languages||[navigator.language||'en'],wait:2500,load(){}};for(const k in d)if(!(k in o))o[k]=d[k];return o})(window.PF||{});
+
+// Hair, strand by strand. World units: 2000 x 1500, the head sits in the middle.
+// A strand is a curve from its root; everything a finger does lives in a coarse grid (which way the hair is pushed, how far it is open).
+const WW=2000,WH=1500,GX=80,GY=60,CELL=25;let SEG=15,VQ;
+let gl,PH,PB,VH,NH=0,TXD,TXB,BGOK=0;const G=new Float32Array(GX*GY*3),GB=new Uint8Array(GX*GY*4);
+const VS=`#version 300 es
+precision highp float;
+layout(location=0) in vec2 q;layout(location=1) in vec4 a;layout(location=2) in vec4 b;layout(location=3) in vec4 c;
+uniform vec4 view;uniform vec4 curl;uniform float T;uniform sampler2D D;uniform vec2 px;uniform float mess;
+out float vt;out float vs;out float op;out vec3 tg;out vec4 cc;out vec2 wp;out float ly;out float vo;
+vec2 dir(float a){return vec2(cos(a),sin(a));}
+vec4 fld(vec2 p){return texture(D,p/vec2(${WW}.,${WH}.));}
+uniform float keep;float stay(float s,float k){return k>.5?0.:step(keep,fract(s*13.7));}
+vec2 cv(float t){vec2 d0=dir(b.x),d1=dir(b.x+b.y);float L=a.z;vec2 p=a.xy+L*(d0*(t-t*t*.5)+d1*(t*t*.5));
+ vec2 d=normalize(mix(d0,d1,t)),n=vec2(-d.y,d.x);float s=t*L,g=smoothstep(0.,.3,t);
+ float ph=c.z*6.2832,w=sin(s*curl.y+ph+b.z*curl.w)*curl.x*(.75+.5*fract(b.z*7.1));p+=n*w*g+d*cos(s*curl.y+ph+b.z*curl.w)*curl.x*curl.z*g;
+ p+=n*(sin(s*.011+b.z*37.)*5.+sin(T*.9+a.x*.006+b.z*3.)*1.2)*g;
+ vec4 f=fld(p);if(mess>0.){float mm=mess*(1.-f.w)*smoothstep(.02,.5,t);p+=n*mm*(sin(b.z*91.+t*3.1)*1.0+sin(b.z*47.+t*7.3)*.45)+d*mm*sin(b.z*63.)*.5;f=fld(p);}vec2 o=(f.xy-.5)*200.;float r=mix(.2,1.,stay(b.z,c.y));p+=o*r*smoothstep(0.,.22,t);return p;}
+void main(){float t=q.x;vec2 p=cv(t),e=cv(min(t+.03,1.03)),d=normalize(e-p+vec2(1e-4)),n=vec2(-d.y,d.x);
+ float w=b.w*(1.-.72*pow(t,3.))*(.55+.45*smoothstep(0.,.06,t))*mix(1.,smoothstep(0.,.1,t),a.w);float hw=max(w*.5,.5*px.x)+px.x*.75;
+ op=fld(p-(fld(p).xy-.5)*200.*mix(.2,1.,stay(b.z,c.y))).z*smoothstep(3.,17.,t*a.z)*stay(b.z,c.x);if(c.y>2.5)op=1.02-fld(p).z*1.5;vs=q.y*hw/max(px.x,1e-5);vo=w*.5/px.x;p+=n*q.y*hw;vt=t;tg=vec3(d,0.);cc=c;wp=p;ly=a.w;
+ gl_Position=vec4((p-view.xy)*view.zw,0.,1.);}`;
+const FS=`#version 300 es
+precision highp float;
+in float vt;in float vs;in float op;in vec3 tg;in vec4 cc;in vec2 wp;in float ly;in float vo;out vec4 o;
+uniform vec3 base,tip,root,lit;uniform vec4 lamp,tv;uniform float rootLen,fade,gloss,ring;
+void main(){float al=clamp(vo+.6-abs(vs),0.,1.);if(al<.02)discard;
+ // the head is a big egg: its surface normal bends the light
+ // the skull bends the light; below it the hair simply hangs, so the surface stops turning under
+ vec2 u=(wp-vec2(1000.,610.))/vec2(500.,640.);vec2 u0=u;u.y=u.y<.12?u.y:.12+(u.y-.12)*.22;float r2=dot(u,u);vec3 N=normalize(vec3(u.x*1.05,u.y*1.05,sqrt(max(0.,1.-min(r2,.96)))));
+ vec3 T3=normalize(tg-N*dot(tg,N)*.9);vec3 L=normalize(lamp.xyz),V=vec3(0.,0.,1.),H=normalize(L+V);
+ // two highlights: a sharp one at the surface, a wide one coloured by the hair
+ float j=(cc.w-.5),a1=dot(T3,H)+.02+j*.10,sp=pow(max(0.,1.-a1*a1),110.),a2=dot(T3,H)-.13+j*.16,s2=pow(max(0.,1.-a2*a2),26.);
+ float df=sqrt(max(0.,1.-pow(dot(T3,L),2.)))*(max(0.,dot(N,L))*.80+.20);
+ vec3 dark=mix(root,mix(base,tip,smoothstep(.35,1.,vt)),smoothstep(rootLen*.6,rootLen,vt+cc.w*.04-.02))*(.70+.60*cc.w);
+ vec3 wh=vec3(.66,.66,.65)*(.66+.44*cc.w);float k=cc.x*(cc.y>1.5&&cc.y<2.5?1.-smoothstep(rootLen*.7,rootLen,vt+cc.w*.05):1.);vec3 col=mix(dark,wh,k);
+ float ao=mix(.34,1.,pow(ly,.6))*mix(.55,1.,smoothstep(0.,.10,vt));ao=mix(ao,mix(.66,1.,ly),k);
+ float edge=smoothstep(.0,.55,N.z);// hair turning away at the sides gets less light
+ vec3 lk=mix(lit,vec3(dot(lit,vec3(.34))),k*.55);vec3 c=col*(.30+1.05*df*lamp.w)*ao*lk*mix(.55,1.,edge);
+ vec3 shc=mix(vec3(1.),clamp(dark*5.2,0.,1.),.55);c+=lk*(sp*gloss*mix(shc,vec3(.34),k)*(.35+1.1*cc.w)+s2*(.055*gloss+mix(.55,.20,k)*col)*(.4+.8*cc.w))*ao*lamp.w*mix(.25,1.,edge);
+ float rg=exp(-pow((u0.y-.03-.20*u0.x*u0.x-j*.13)/.062,2.))+.45*exp(-pow((u0.y-.17-.20*u0.x*u0.x-j*.10)/.05,2.));c+=lit*rg*ring*(.03+.9*col)*(.35+1.1*cc.w)*mix(.2,1.,ly)*mix(.3,1.,edge)*lamp.w;
+ // a softer light from the left keeps the shadow side alive
+ vec3 L2=normalize(vec3(-.85,.10,.55));float t3=dot(T3,normalize(L2+V));c+=lit*(pow(max(0.,1.-t3*t3),40.)*.07*gloss*(.3+cc.w)+col*.26*max(0.,dot(N,L2)))*ao;
+ // the television flickers from above
+ float tl=pow(max(0.,1.-pow(dot(T3,normalize(vec3(.1,-.8,.55)+V)),2.)),20.)*max(0.,.3-u.y*.9);c+=tv.rgb*tv.w*(tl*.30+.05*max(0.,.2-u.y))*ao;
+ float a=al*fade*(1.-smoothstep(.3+.4*cc.w,.55+.4*cc.w,op)*(cc.y>2.5?1.:.96));o=vec4(c*a,a);}`;
+const VB=`#version 300 es
+in vec2 q;out vec2 v;uniform vec4 view;void main(){v=q;gl_Position=vec4((q*vec2(${WW}.,${WH}.)-view.xy)*view.zw,0.,1.);}`;
+const FB=`#version 300 es
+precision highp float;in vec2 v;out vec4 o;uniform sampler2D B;uniform vec3 lit,skin;uniform vec4 tv;uniform float gray;
+float h1(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x);}
+float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
+void main(){vec3 c=texture(B,v).rgb;vec2 w=v*vec2(${WW}.,${WH}.);vec2 u=(w-vec2(1000.,610.))/vec2(392.,452.);float r2=dot(u,u);
+ // hair throws a soft shadow on whatever is behind the head
+ c*=mix(1.,.62,smoothstep(1.7,.9,r2));
+ if(r2<1.02){vec3 N=vec3(u,sqrt(max(0.,1.-r2)));float d=max(0.,dot(N,normalize(vec3(.10,-.62,.70))));vec3 s=skin*(.50+.52*d);s*=.95+.07*ns(w*.035)+.05*ns(w*.16);s=mix(s,s*vec3(.93,.80,.76),.5*ns(w*.018));
+  // every hair leaves a dot
+  vec2 g=w/7.5,ci=floor(g);float dot_=0.;for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 q=ci+vec2(i,j),z=q+.5+.38*(vec2(h1(q+3.1),h1(q+7.7))-.5)*2.;dot_=max(dot_,smoothstep(.20,.07,length(g-z))*step(.12,h1(q+1.3)));}
+  s=mix(s,mix(vec3(.10,.07,.06),vec3(.75,.72,.68),gray*step(h1(ci+9.),gray)),dot_*.42);c=mix(c,s,smoothstep(1.02,.97,r2));}
+ c*=lit;c+=tv.rgb*tv.w*.05*(1.-v.y);o=vec4(c,1.);}`;
+const FG_=`#version 300 es
+precision highp float;in vec2 v;out vec4 o;uniform vec3 tint;uniform vec4 vig;uniform vec2 res;uniform float T;
+float h1(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x);}
+void main(){vec2 p=v-.5;p.x*=mix(1.,res.x/res.y,.35);float d=smoothstep(vig.x,vig.y,length(p));vec2 g=floor(gl_FragCoord.xy/vig.w);float n=h1(g+fract(T)*61.)+h1(g*1.7+fract(T)*17.)-1.;o=vec4(clamp(tint*(1.-d*.62)*(1.+n*vig.z)*.5,0.,1.),1.);}`;
+let PG_;
+function grade(T,g){gl.useProgram(PG_.p);gl.bindVertexArray(bQuad);gl.blendFunc(gl.DST_COLOR,gl.SRC_COLOR);gl.uniform4f(PG_.u.view,WW/2,WH/2,2/WW,-2/WH);gl.uniform3fv(PG_.u.tint,g.tint||[1,1,1]);gl.uniform4f(PG_.u.vig,.38,.92,g.grain!=null?g.grain:.05,Math.max(1,Math.round(gl.drawingBufferWidth/620)));gl.uniform2f(PG_.u.res,gl.drawingBufferWidth,gl.drawingBufferHeight);gl.uniform1f(PG_.u.T,T%7);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA)}
+function strip(n){SEG=n;const Q=[];for(let i=0;i<=n;i++){const t=i/n;Q.push(t,-1,t,1)}gl.bindBuffer(gl.ARRAY_BUFFER,VQ);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(Q),gl.STATIC_DRAW)}
+function sh(v,f){const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));gl.attachShader(p,x)}gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(p));const u={};for(let i=0,n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i<n;i++){const k=gl.getActiveUniform(p,i).name;u[k]=gl.getUniformLocation(p,k)}return{p,u}}
+function tex(){const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);for(const[k,v]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,v);return t}
+let bInst,bQuad;
+function glInit(cv){gl=cv.getContext('webgl2',{alpha:false,antialias:false,preserveDrawingBuffer:!!window.KEEP,powerPreference:'high-performance'});if(!gl)return false;
+ PH=sh(VS,FS);PB=sh(VB,FB);PG_=sh(VB,FG_);TXD=tex();TXB=tex();gl.bindTexture(gl.TEXTURE_2D,TXB);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([120,90,70,255]));
+ const Q=[];for(let i=0;i<=SEG;i++){const t=i/SEG;Q.push(t,-1,t,1)}VH=gl.createVertexArray();gl.bindVertexArray(VH);VQ=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,VQ);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(Q),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+ bInst=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bInst);for(let i=0;i<3;i++){gl.enableVertexAttribArray(1+i);gl.vertexAttribPointer(1+i,4,gl.FLOAT,false,48,i*16);gl.vertexAttribDivisor(1+i,1)}
+ bQuad=gl.createVertexArray();gl.bindVertexArray(bQuad);const b2=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b2);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([0,0,1,0,0,1,1,1]),gl.STATIC_DRAW);gl.bindAttribLocation(PB.p,0,'q');const l=gl.getAttribLocation(PB.p,'q');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+ gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);return true}
+
+// Whose hair, which way it falls, where the white ones are; and what a finger does to it
+const cl=(v,a,b)=>v<a?a:v>b?b:v,mx=(a,b,t)=>a+(b-a)*t,PI=Math.PI,hyp=Math.hypot;
+function rng(s){let a=s>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+// seen from behind and a little above. The parting runs from the top down to the crown; from there everything falls
+const HX=1000,HY=610,RX=405,RY=470,CX=1012,CY=430;
+const part_=y=>1004+26*Math.sin((y-140)/150)+(y>CY?0:0);
+const inEgg=(x,y,k=1)=>{const u=(x-HX)/(RX*k),v=(y-HY)/(RY*k);return u*u+v*v<1};
+let ST=[],TG=[];// all strands (for the buffer), the white ones that count
+const D2=PI/180;
+function flow(x,y,H){const up=cl((CY+40-y)/110,0,1),dx=x-part_(Math.min(y,CY)),sd=dx<0?-1:1,ax=Math.abs(dx);
+ // above the crown: away from the parting, then down. below it: straight out from the crown, then down
+ // hair leaves the head sideways only as far as it can and still hang down close to it
+ const L_=H.len||500,lim=Math.acos(cl(2*((H.wide||436)-Math.abs(x-HX))/L_,-.2,1))/D2;
+ const aR=Math.max(lim,mx(4,74,Math.pow(cl(ax/390,0,1),.8))),a1=sd>0?aR:180-aR;let a2=Math.atan2((y-CY)*1.15+30,x-CX)/D2;const fall=cl((y-CY)/330,0,1);a2=mx(a2,90-(x-CX)*.055,fall);a2=x>HX?Math.max(a2,lim):Math.min(a2,180-lim);
+ let a=mx(a2,a1,up);const end=90+(x-HX)/RX*(H.splay!=null?H.splay:-7);return[a*D2,(end-a)*D2]}
+const far=(x,y)=>y<CY?Math.abs(x-part_(y))/430+(CY-y)/2600:hyp((x-CX)/470,(y-CY)/600);
+function strand(R,x,y,o){const[a,b]=flow(x,y,o),s=R();const ck=Math.floor(x/30)*7.13+Math.floor(y/64)*3.77,c0=ck-Math.floor(ck);
+ const v=(y-HY)/RY,len=o.len*(.74+.42*R())*(o.cut?cl(1.12-(y-150)/o.cut,.16,1.1):1);const ly=1-cl(far(x,y),0,1)+(R()-.5)*.15;
+ return[x,y,len,cl(o.ly!=null?o.ly:ly,.02,1),a+(R()-.5)*.12+(c0-.5)*.10,b+(R()-.5)*.16+(c0-.5)*.10,s,o.w*(.72+.5*R()),o.k!=null?o.k:(R()<o.gray?1:0)*(.75+.25*R()),o.kind||0,c0,R()]}
+function grow(H,N,seed){const R=rng(seed);ST=[];TG=[];let n=0,g=0;
+ while(n<N&&g++<N*9){const x=mx(HX-RX,HX+RX,R()),y=mx(HY-RY,HY+RY,R());if(!inEgg(x,y,.985))continue;
+  const p=mx(1,.42,cl(far(x,y)*1.6,0,1));if(R()>p)continue;ST.push(strand(R,x,y,H));n++}
+ // short new hair along the parting: it never lies quite flat
+ for(let i=0;i<N*.022;i++){const y=mx(165,CY+40,R()),x=part_(y)+(R()-.5)*26,s=strand(R,x,y,{...H,len:H.len*(.05+.16*R()),w:H.w*.55,ly:.93+.07*R(),cut:0});s[4]+=(R()-.5)*.9;ST.push(s)}
+ for(const t of H.white||[]){const s=strand(R,t.x,t.y,{...H,cut:0,len:t.len||420,ly:cl(1-cl(far(t.x,t.y),0,1)-t.d,.02,1),k:1,kind:1});s[7]=H.w*1.35;s[2]=t.len||420;s.top=t.d<0;ST.push(s);TG.push({s,d:t.d});
+  // the same hair once more, above all the others: it shows only where a hand has opened the hair
+  if(!s.top){const c=[...s];c[9]=3;c[3]=.95;c.cp=1;c.z=9;s.cp_=c;ST.push(c)}}
+ ST.sort((a,b)=>(a.z||a[3])-(b.z||b[3]));upInst()}
+function upInst(){const F=new Float32Array(ST.length*12);ST.forEach((s,i)=>{F.set(s,i*12);s.i=i});NH=ST.length;gl.bindBuffer(gl.ARRAY_BUFFER,bInst);gl.bufferData(gl.ARRAY_BUFFER,F,gl.DYNAMIC_DRAW)}
+function setLen(s,L){gl.bindBuffer(gl.ARRAY_BUFFER,bInst);gl.bufferSubData(gl.ARRAY_BUFFER,s.i*48+8,new Float32Array([L]));if(s.cp_)setLen(s.cp_,L)}
+const NT=new Float32Array(GX*GY).fill(1);// how neatly it has been combed
+// ---- the grid -------------------------------------------------------------
+const gi=(x,y)=>(cl(y,0,GY-1)*GX+cl(x,0,GX-1))*3;
+function fld(x,y,o){const u=x/WW*GX-.5,v=y/WH*GY-.5,i=Math.floor(u),j=Math.floor(v),f=u-i,g=v-j;for(let k=0;k<3;k++){const a=G[gi(i,j)+k],b=G[gi(i+1,j)+k],c=G[gi(i,j+1)+k],d=G[gi(i+1,j+1)+k];o[k]=(a*(1-f)+b*f)*(1-g)+(c*(1-f)+d*f)*g}return o}
+function push(ax,ay,bx,by,R,k){const mxx=bx-ax,myy=by-ay,L=hyp(mxx,myy);if(L<.5)return;const x0=Math.floor((Math.min(ax,bx)-R)/CELL),x1=Math.ceil((Math.max(ax,bx)+R)/CELL),y0=Math.floor((Math.min(ay,by)-R)/CELL),y1=Math.ceil((Math.max(ay,by)+R)/CELL),q=Math.min(L,60)/60;
+ for(let j=Math.max(0,y0);j<=Math.min(GY-1,y1);j++)for(let i=Math.max(0,x0);i<=Math.min(GX-1,x1);i++){const x=(i+.5)*CELL,y=(j+.5)*CELL,t=cl(((x-ax)*mxx+(y-ay)*myy)/(L*L),0,1),px=ax+mxx*t,py=ay+myy*t,dx=x-px,dy=y-py,d=hyp(dx,dy);if(d>R)continue;const w=1-d/R,e=gi(i,j),n=d<1?0:1/d;
+  const u=d/R,side=Math.min(1,u/.21)*(1-u)*(1.27-.27*u);
+  const wo=cl(1.35-d/(R*.40),0,1);const m0=hyp(G[e],G[e+1]);G[e]+=(dx*n*side*40+mxx/L*w*w*12)*q*k;G[e+1]+=(dy*n*side*40+myy/L*w*w*12)*q*k;G[e+2]=Math.min(1,G[e+2]+wo*q*.8*k);const m=hyp(G[e],G[e+1]);const lim=Math.max(m0,66*Math.min(1,side*1.1));if(m>lim){G[e]*=lim/m;G[e+1]*=lim/m}}}
+function relax(dt){const kd=Math.exp(-dt/4.6),ko=Math.exp(-dt/5.2);for(let j=0;j<GY;j++)for(let i=0;i<GX;i++){const e=gi(i,j);G[e]*=kd;G[e+1]*=kd;G[e+2]*=ko;const p=(j*GX+i)*4;GB[p]=127.5+cl(G[e],-99,99)*1.275;GB[p+1]=127.5+cl(G[e+1],-99,99)*1.275;GB[p+2]=G[e+2]*255;GB[p+3]=NT[j*GX+i]*255}}
+// the same curve as in the shader, for the white ones
+const F3=[0,0,0];
+function curveAt(s,t,C,T,o){const L=s[2],a=s[4],b=s[5],d0x=Math.cos(a),d0y=Math.sin(a),d1x=Math.cos(a+b),d1y=Math.sin(a+b),h=t*t*.5;let x=s[0]+L*(d0x*(t-h)+d1x*h),y=s[1]+L*(d0y*(t-h)+d1y*h),dx=mx(d0x,d1x,t),dy=mx(d0y,d1y,t),m=1/hyp(dx,dy);dx*=m;dy*=m;const nx=-dy,ny=dx,S=t*L,g=cl(t/.3,0,1),g2=g*g*(3-2*g),ph=s[10]*6.2832,ar=S*C[1]+ph+s[6]*C[3],fr=s[6]*7.1,w=Math.sin(ar)*C[0]*(.75+.5*(fr-Math.floor(fr)))+Math.sin(S*.011+s[6]*37)*5+Math.sin(T*.9+s[0]*.006+s[6]*3)*1.2,cq=Math.cos(ar)*C[0]*C[2];
+ x+=(nx*w+dx*cq)*g2;y+=(ny*w+dy*cq)*g2;fld(x,y,F3);const r=.2,u=cl(t/.22,0,1),k=r*u*u*(3-2*u);o[0]=x+F3[0]*k;o[1]=y+F3[1]*k;o[2]=F3[2];return o}
+
+/* ---------- words. m = mom, i = me. Lines are film subtitles: short enough to read while a hand is busy ---------- */
+const TX_={
+'zh-TW':{st:{b:'陪她坐一下',go:'我先走了',bye:['m路上小心。到家打給我。'],late:['m這麼晚還不睡？','i快了。','m快了是幾點？'],early:['m這麼早起來？','i睡不著。','m我也是。'],work:['m下班了喔？','i嗯。','m辛苦了。'],rest:['m今天不用上班喔？','i放假。','m那怎麼不多睡一點。'],
+  d:[['m有沒有吃飯？','i有。','m吃什麼？','i……便當。','m又吃便當。'],['m錢夠不夠用？','i夠。','m不夠要說。'],['m穿這樣不冷喔？','i不會。','m我看了都冷。'],['m隔壁阿明生第二個了。','i喔。','m我只是說一下。'],['m你上次說的那個朋友呢？','i哪個？','m沒事，我隨便問。'],['m冰箱有水果。','i等一下吃。','m我切好了。'],['m這個要怎麼截圖？','i兩個一起按。','m我按了。它關機了。'],['m我傳給你的影片有看嗎？','i有。','m那它在講什麼？','i……'],['m你昨天幾點睡？','i十二點。','m你兩點還幫我按讚。'],['m要不要帶菜回去？','i不用啦。','m我裝好了，在桌上。'],['m你爸以前頭髮比我多。','i現在呢？','m現在比較好洗。'],['m你說長大要買房子給我。','i有嗎？','m你六歲說的。'],['m你是不是瘦了？','i沒有啊。','m那就是胖了。'],['m工作還好嗎？','i還好。','m還好就是不好。'],['m你房間我都沒動。','i真的？','m只丟了一點點。'],['m遙控器呢？','i在你手上。','m喔。'],['m你小時候最怕洗頭。','i現在不怕了。','m以前都是我洗的。'],['m下次什麼時候回來？','i下個月吧。','m沒關係，有空再回來。']],
+  me:['m咦，你也有一根白的。','i真的假的？','m別動。一塊錢。'],k:{10:'m你還在拔喔？',25:'m再拔就沒了。',50:'m五十塊了，你要發財了。',100:'m好啦，我付不出來了。'}},
+ label:'繁體中文',name:'一根一塊錢',tl:[['一','根'],['一','塊錢']],mo:n=>n+' 塊',pull:'捏住白的那根，往外拉',sound:'聲音',lang:'語言',games:'其他遊戲',hair:'用手指',comb:'用梳子',close:'關閉',done:'好了',send:'傳給媽媽',save:'存成圖片',again:'再拔一次',copied:'複製好了，貼給她',saved:'長按圖片就能存下來',mom:'媽',from:'從 {y} 年接著拔',over:'從頭開始',
+ sh:'媽，我幫你拔過 {n} 根白頭髮，你說錢先幫我存著。這個週末我回家拿。',im:['{y} 年，我幫媽媽拔了 {n} 根白頭髮。','{m}，她說先幫我存著。'],
+ wrong:['唉唷！那是黑的！','黑的要倒扣喔。','你是故意的吧？'],idle:['找到沒？','睡著了喔？'],hol:['','母親節','','','','初四','中秋節',''],
+ c:[{cap:'1996 年，我六歲',s:['m幫我拔白頭髮，一根一塊錢。'],tip:'捏住白的，往外拉',p:{1:['m真的是白的喔？'],2:['m應該還有一根。']},e:['m{n} 根，{m}。媽媽先幫你存起來。'],o:'那年夏天，她只有三根白頭髮。'},
+  {cap:'1999 年，母親節',s:['i今天母親節，算你便宜。','m都藏在裡面，要撥開來找。'],tip:'用手指把頭髮撥開',p:{3:['i一根五塊好不好？','m那我叫你爸來拔。']},e:['m{m}。我先幫你存著。'],o:'她存到哪裡去，我一直沒問。'},
+  {cap:'2002 年，過年前',s:['m剛燙的，三千塊，小心一點。'],p:{2:['m不要給我拉直喔！'],5:['m噓，在開獎。']},e:['m沒中。{m}，先存著。'],o:'那年開始，我不用墊椅子了。'},
+  {cap:'2005 年，考完試的下午',s:[],tip:'慢慢拉，不要吵醒她',w:['嗯……','我沒睡，我只是閉一下眼睛。','幾點了？'],p:{},e:[],o:'她說只是閉一下眼睛，睡了兩個小時。'},
+  {cap:'2009 年，放假回家',s:['m我染過了，看不出來吧？','i看不出來。'],p:{2:['m那你在拔什麼？'],7:['m你太久沒回來，它又長了。']},e:['m好了好了，先吃飯。'],o:'一個月回家一次，拔的沒有長的快。'},
+  {cap:'2014 年，初四',s:['m你幾點的車？','i六點十分。','m那拔幾根就好。'],p:{},e:['m好了，趕快去。水果在袋子裡。'],o:'袋子裡有水果、雞湯，還有一包衛生紙。'},
+  {cap:'2020 年，中秋節',s:['m喂？有看到我嗎？','i媽，我只看到你的頭髮。','m這樣呢？','i……更近了。','m沒關係，你忙你的。'],p:{},e:[],o:'那兩年回不去，一根都沒拔到。'},
+  {cap:'今天',s:['m不用拔了，拔不完了。','i那我幫你梳。'],tip:'慢慢梳',p:{1:['m小時候都是我幫你梳。'],2:['m你以前都坐不住。'],3:['m好舒服。']},e:[],o:''}],
+ f:['{y} 年，我幫她拔了 {n} 根白頭髮。','{m}，她說先幫我存著。','她大約有十萬根頭髮。照這個速度，要再回家 {t} 次才拔得完。','不用拔完。','回家就好。']},
+en:{st:{b:'Stay a little longer',go:'I should get going',bye:['mCall me when you get home.'],late:['mWhy are you still up?','iGoing to bed soon.','mHow soon is soon?'],early:['mYou’re up early.','iCouldn’t sleep.','mMe neither.'],work:['mLong day?','iYeah.','mSit. Rest a bit.'],rest:['mNo work today?','iDay off.','mYou should have slept in.'],
+  d:[['mDid you eat?','iYes.','mWhat did you eat?','i…Cereal.','mThat’s not food.'],['mAre you okay for money?','iI’m fine.','mYou’d tell me, right?'],['mAren’t you cold in that?','iNo.','mI’m cold just looking at you.'],['mThe neighbor’s son had a second baby.','iOh.','mI’m just telling you.'],['mWhat happened to that friend of yours?','iWhich one?','mNever mind. Just asking.'],['mThere’s fruit in the fridge.','iLater.','mI already cut it up.'],['mHow do I take a screenshot?','iPress both buttons.','mI did. Now it’s off.'],['mDid you watch the video I sent?','iYes.','mWhat was it about?','i…'],['mWhat time did you go to bed?','iMidnight.','mYou liked my photo at two.'],['mTake some food home.','iI’m okay.','mIt’s already packed.'],['mYour father used to have more hair than me.','iAnd now?','mNow it’s easier to wash.'],['mYou said you’d buy me a house one day.','iDid I?','mYou were six.'],['mHave you lost weight?','iNo.','mThen you’ve gained some.'],['mHow’s work?','iFine.','mFine means not fine.'],['mI didn’t touch your room.','iReally?','mI only threw out a little.'],['mWhere’s the remote?','iIn your hand.','mOh.'],['mYou used to hate having your hair washed.','iNot anymore.','mI was the one washing it.'],['mWhen will you be back?','iNext month, maybe.','mNo rush. Whenever you can.']],
+  me:['mOh, you’ve got a gray one too.','iNo way.','mHold still. One nickel.'],k:{10:'mStill pulling?',25:'mI won’t have any left.',50:'mYou’re going to be rich.',100:'mAll right, I can’t afford you.'}},
+ label:'English',name:'A Nickel a Hair',tl:[['','A Nickel'],['','a Hair','_']],mo:n=>n<20?n*5+' cents':'$'+(n*.05).toFixed(2),pull:'Pinch the white one and pull',sound:'Sound',lang:'Language',games:'More games',hair:'Fingers',comb:'Comb',close:'Close',done:'Done',send:'Send it to Mom',save:'Save the picture',again:'Once more',copied:'Copied. Now paste it to her',saved:'Press and hold the picture to save it',mom:'Mom',from:'Continue from {y}',over:'Start over',
+ sh:'Mom, I pulled out {n} of your gray hairs and you said you’d keep the money safe for me. I’m coming home this weekend to collect.',im:['In {y} years I pulled out {n} of Mom’s gray hairs.','{m}. She’s keeping it safe for me.'],
+ wrong:['Ow! That one was black!','Black ones cost you.','You did that on purpose.'],idle:['Found one?','Did you fall asleep?'],hol:['','Mother’s Day','','','','','',''],
+ c:[{cap:'1996. I was six.',s:['mPull out my gray hairs. A nickel each.'],tip:'Pinch the white one and pull',p:{1:['mAre you sure that was a gray one?'],2:['mThere should be one more.']},e:['m{n} hairs, {m}. I’ll keep it safe for you.'],o:'That summer she only had three.'},
+  {cap:'1999. Mother’s Day.',s:['iMother’s Day discount, just for you.','mThey hide underneath. Part the hair.'],tip:'Part the hair with your finger',p:{3:['iCould we make it a quarter?','mThen I’ll ask your father.']},e:['m{m}. I’ll keep it safe for you.'],o:'I never asked where she kept it.'},
+  {cap:'2002. The day after her perm.',s:['mThis cost a fortune. Be careful.'],p:{2:['mDon’t you straighten it!'],5:['mShh. They’re drawing the numbers.']},e:['mNothing. {m}, I’ll put it with the rest.'],o:'That was the year I stopped needing the stool.'},
+  {cap:'2005. After my exams.',s:[],tip:'Pull slowly. Don’t wake her',w:['Mmm…','I’m not sleeping. Just resting my eyes.','What time is it?'],p:{},e:[],o:'She was just resting her eyes. For two hours.'},
+  {cap:'2009. Home for a weekend.',s:['mI dyed it. You can’t tell, can you?','iCan’t tell at all.'],p:{2:['mThen what are you pulling?'],7:['mYou were gone so long, they grew back.']},e:['mThat’s enough. Come and eat.'],o:'I came home once a month. They grew faster than that.'},
+  {cap:'2014. The holidays are over.',s:['mWhen’s your train?','iTen past six.','mJust a few, then.'],p:{},e:['mGo, go, you’ll miss it. There’s fruit in the bag.'],o:'In the bag: fruit, soup and, for some reason, tissues.'},
+  {cap:'2020. On a screen.',s:['mHello? Can you see me?','iMom, I can only see your hair.','mHow about now?','i…Closer.','mIt’s all right. I know you’re busy.'],p:{},e:[],o:'Two years I couldn’t get home. Not one hair.'},
+  {cap:'Today.',s:['mDon’t bother. There are too many now.','iThen I’ll comb it for you.'],tip:'Comb it gently',p:{1:['mI used to do this for you.'],2:['mYou could never sit still.'],3:['mThat’s nice.']},e:[],o:''}],
+ f:['In {y} years I pulled out {n} of her gray hairs.','{m}. She says she’s keeping it safe for me.','She has about a hundred thousand hairs. At this rate I’d have to come home {t} more times.','No need to finish.','Just come home.']},
+ja:{st:{b:'もう少しいる',go:'そろそろ行くね',bye:['m気をつけて。着いたら電話してね。'],late:['mまだ起きてるの？','iもう寝るよ。','m「もう」って何時？'],early:['m早いわね。','i目が覚めちゃって。','m私も。'],work:['m仕事、終わった？','iうん。','mお疲れさま。'],rest:['m今日は休み？','i休み。','mもっと寝てればいいのに。'],
+  d:[['mごはん食べた？','i食べた。','m何食べたの？','i……カップめん。','mそれはごはんじゃないの。'],['mお金、足りてる？','i足りてるよ。','m足りなかったら言いなさいよ。'],['mそのかっこう、寒くない？','i寒くない。','m見てるこっちが寒い。'],['mお隣の子、二人目だって。','iへえ。','m言ってみただけ。'],['m前に話してた人、どうなった？','iどの人？','mううん、なんでもない。'],['m冷蔵庫にりんごあるよ。','iあとで。','mもうむいてあるの。'],['mスクショって、どうやるの？','i二つ同時に押して。','m押した。電源が切れた。'],['m送った動画、見た？','i見たよ。','mなんの動画だった？','i……'],['mゆうべ何時に寝たの？','i十二時。','m二時に「いいね」くれたよね。'],['mおかず、持って帰る？','iいいよ。','mもうつめてある。'],['mお父さん、昔は私より髪が多かったの。','i今は？','m今は洗うのが楽そう。'],['m大きくなったら家を買ってくれるって言った。','i言ったっけ？','m六歳のときにね。'],['mやせた？','iやせてないよ。','mじゃあ、太ったのね。'],['m仕事、どう？','iまあまあ。','mまあまあは、よくないってことね。'],['m部屋、そのままにしてあるから。','iほんと？','mちょっとだけ捨てた。'],['mリモコン知らない？','i手に持ってるよ。','mあら。'],['m小さいころ、髪を洗うのがきらいだったね。','iもう平気だよ。','m洗ってたのは私だけどね。'],['m次はいつ帰るの？','i来月かな。','mいいのよ、来られるときで。']],
+  me:['mあら、あなたにも一本ある。','iうそでしょ？','m動かないで。十円ね。'],k:{10:'mまだぬいてるの？',25:'mなくなっちゃうわよ。',50:'mもう五百円。お金持ちね。',100:'mもう払えません。'}},
+ label:'日本語',name:'一本十円',tl:[['一','本'],['十','円']],mo:n=>n*10+'円',pull:'白いのをつまんで、引っぱる',sound:'音',lang:'言語',games:'ほかのゲーム',hair:'指',comb:'くし',close:'とじる',done:'おわり',send:'お母さんに送る',save:'画像を保存',again:'もう一度',copied:'コピーしました。貼って送ろう',saved:'画像を長押しで保存できます',mom:'母',from:'{y}年からつづける',over:'はじめから',
+ sh:'お母さん、白髪を{n}本ぬいたお金、「預かっておくね」って言ってたよね。今度の週末、取りに帰ります。',im:['{y}年で、母の白髪を{n}本ぬいた。','{m}。預かってくれているらしい。'],
+ wrong:['いたっ！それ黒いの！','黒いのは減額だからね。','わざとでしょ。'],idle:['見つかった？','寝ちゃった？'],hol:['','母の日','','','','','',''],
+ c:[{cap:'1996年、六歳',s:['m白髪ぬいて。一本十円。'],tip:'白いのをつまんで、引っぱる',p:{1:['mほんとに白いやつ？'],2:['mもう一本あるはず。']},e:['m{n}本で{m}。お母さんが預かっておくね。'],o:'あの夏、白髪は三本だけだった。'},
+  {cap:'1999年、母の日',s:['i母の日だから、まけてあげる。','m奥にかくれてるの。かき分けて。'],tip:'指で髪をかき分ける',p:{3:['i一本五十円にしない？','mじゃあ、お父さんに頼む。']},e:['m{m}ね。預かっておくから。'],o:'どこに預けたのか、聞いたことがない。'},
+  {cap:'2002年、パーマの次の日',s:['m高かったんだから、気をつけて。'],p:{2:['mのばさないでよ！'],5:['mしーっ、いま抽選。']},e:['mはずれ。{m}、預かっておくね。'],o:'この年から、踏み台がいらなくなった。'},
+  {cap:'2005年、テストが終わった午後',s:[],tip:'ゆっくり引く。起こさないように',w:['んー……','寝てないよ。目をつぶってるだけ。','いま何時？'],p:{},e:[],o:'目をつぶってるだけ、と言って二時間寝た。'},
+  {cap:'2009年、帰省',s:['m染めたの。わからないでしょ？','iぜんぜんわからない。'],p:{2:['mじゃあ、何をぬいてるの？'],7:['mしばらく来ないから、また生えたのよ。']},e:['mもういいわ。ごはんにしよう。'],o:'月に一度の帰省では、追いつかない。'},
+  {cap:'2014年、正月の四日',s:['m電車、何時？','i六時十分。','mじゃあ、ちょっとだけ。'],p:{},e:['mほら、もう行きなさい。袋にみかん入れたから。'],o:'袋には、みかんとおもちと、なぜかティッシュ。'},
+  {cap:'2020年、画面ごし',s:['mもしもし？見えてる？','iお母さん、髪しか見えない。','mこれでどう？','i……もっと近い。','mいいのよ。忙しいんでしょ。'],p:{},e:[],o:'二年帰れなかった。一本もぬけなかった。'},
+  {cap:'今日',s:['mもういいよ。きりがないから。','iじゃあ、とかしてあげる。'],tip:'ゆっくり、とかす',p:{1:['m昔は私がとかしてあげたのに。'],2:['mじっとしてない子だったわ。'],3:['m気持ちいい。']},e:[],o:''}],
+ f:['{y}年で、白髪を{n}本ぬいた。','{m}。預かってくれているらしい。','髪の毛はおよそ十万本。このペースだと、あと{t}回帰らないとぬき終わらない。','ぬき終わらなくていい。','帰るだけでいい。']},
+es:{st:{b:'Quedarme un rato más',go:'Me tengo que ir',bye:['mAvísame cuando llegues.'],late:['m¿Todavía no te acuestas?','iYa voy.','m¿Y cuándo es «ya»?'],early:['mQué temprano.','iNo podía dormir.','mYo tampoco.'],work:['m¿Un día largo?','iSí.','mSiéntate y descansa.'],rest:['m¿Hoy no trabajas?','iTengo el día libre.','mHaber dormido más.'],
+  d:[['m¿Comiste?','iSí.','m¿Qué comiste?','i…Cereales.','mEso no es comida.'],['m¿Te alcanza el dinero?','iSí.','mSi no, me lo dices.'],['m¿No tienes frío así?','iNo.','mMe da frío a mí de verte.'],['mEl hijo de la vecina ya va por el segundo.','iAh.','mYo solo lo comento.'],['m¿Y aquella amistad tuya?','i¿Cuál?','mNada, nada. Por saber.'],['mHay fruta en la nevera.','iLuego.','mYa está cortada.'],['m¿Cómo se hace una captura?','iAprieta los dos botones.','mYa. Se apagó.'],['m¿Viste el video que te mandé?','iSí.','m¿De qué iba?','i…'],['m¿A qué hora te acostaste?','iA las doce.','mA las dos le diste «me gusta» a mi foto.'],['mLlévate comida.','iNo hace falta.','mYa te la preparé.'],['mTu padre tenía más pelo que yo.','i¿Y ahora?','mAhora se lo lava más rápido.'],['mDijiste que me ibas a comprar una casa.','i¿Yo?','mTenías seis años.'],['m¿Adelgazaste?','iNo.','mEntonces engordaste.'],['m¿Qué tal el trabajo?','iBien.','mEse «bien» no me gusta.'],['mNo toqué nada de tu cuarto.','i¿De verdad?','mSolo tiré un poquito.'],['m¿Dónde está el control?','iLo tienes en la mano.','mAh.'],['mAntes odiabas lavarte el pelo.','iYa no.','mTe lo lavaba yo.'],['m¿Cuándo vuelves?','iEl mes que viene, quizás.','mSin prisa. Cuando puedas.']],
+  me:['mUy, tú también tienes una.','i¿En serio?','mNo te muevas. Una moneda.'],k:{10:'m¿Sigues quitando?',25:'mMe vas a dejar calva.',50:'mCincuenta monedas. Qué negocio.',100:'mYa está, no me alcanza para pagarte.'}},
+ label:'Español',name:'Una moneda por cana',tl:[['','Una moneda'],['','por cana','_']],mo:n=>n+(n===1?' moneda':' monedas'),pull:'Pellizca la blanca y tira',sound:'Sonido',lang:'Idioma',games:'Más juegos',hair:'Dedos',comb:'Peine',close:'Cerrar',done:'Listo',send:'Mandárselo a mamá',save:'Guardar la imagen',again:'Otra vez',copied:'Copiado. Pégaselo a ella',saved:'Mantén pulsada la imagen para guardarla',mom:'Mamá',from:'Seguir desde {y}',over:'Empezar de nuevo',
+ sh:'Mamá, te quité {n} canas y dijiste que me guardabas las monedas. Este fin de semana voy a casa a buscarlas.',im:['En {y} años le quité {n} canas a mamá.','{m}. Dice que me las guarda.'],
+ wrong:['¡Ay! ¡Esa era negra!','Las negras descuentan.','Lo haces a propósito.'],idle:['¿La encontraste?','¿Te dormiste?'],hol:['','Día de la Madre','','','','','',''],
+ c:[{cap:'1996. Yo tenía seis años.',s:['mQuítame las canas. Una moneda cada una.'],tip:'Pellizca la blanca y tira',p:{1:['m¿Seguro que era blanca?'],2:['mTiene que haber otra.']},e:['m{m}. Yo te las guardo.'],o:'Aquel verano solo tenía tres.'},
+  {cap:'1999. Día de la Madre.',s:['iHoy te hago descuento.','mSe esconden debajo. Aparta el pelo.'],tip:'Aparta el pelo con el dedo',p:{3:['i¿Y cinco monedas por cada una?','mEntonces se lo pido a tu padre.']},e:['m{m}. Yo te las guardo.'],o:'Nunca le pregunté dónde las guardaba.'},
+  {cap:'2002. Recién hecha la permanente.',s:['mMe costó un dineral. Con cuidado.'],p:{2:['m¡No me la alises!'],5:['mChist, que están sorteando.']},e:['mNada. {m}, te las guardo.'],o:'Ese año dejé de necesitar el banquito.'},
+  {cap:'2005. Después de los exámenes.',s:[],tip:'Tira despacio, no la despiertes',w:['Mmm…','No duermo. Solo descanso los ojos.','¿Qué hora es?'],p:{},e:[],o:'Solo descansaba los ojos. Dos horas.'},
+  {cap:'2009. Un fin de semana en casa.',s:['mMe lo teñí. No se nota, ¿verdad?','iNo se nota nada.'],p:{2:['m¿Y entonces qué me quitas?'],7:['mTardaste tanto que volvieron a salir.']},e:['mYa está. Ven a comer.'],o:'Volvía una vez al mes. Ellas crecían más rápido.'},
+  {cap:'2014. Se acabaron las fiestas.',s:['m¿A qué hora sale tu tren?','iA las seis y diez.','mEntonces solo unas pocas.'],p:{},e:['mAnda, que lo pierdes. Llevas fruta en la bolsa.'],o:'En la bolsa: fruta, sopa y, no sé por qué, pañuelos.'},
+  {cap:'2020. Por la pantalla.',s:['m¿Hola? ¿Me ves?','iMamá, solo veo tu pelo.','m¿Y ahora?','i…Más cerca.','mNo pasa nada. Sé que tienes mucho que hacer.'],p:{},e:[],o:'Dos años sin poder volver. Ni una cana.'},
+  {cap:'Hoy.',s:['mDéjalo. Ya son demasiadas.','iEntonces te peino.'],tip:'Péinala despacio',p:{1:['mAntes te peinaba yo.'],2:['mNo parabas ni un minuto.'],3:['mQué gusto.']},e:[],o:''}],
+ f:['En {y} años le quité {n} canas.','{m}. Dice que me las guarda.','Tiene unos cien mil cabellos. A este paso tendría que volver a casa {t} veces más.','No hace falta acabar.','Basta con volver.']},
+pt:{st:{b:'Ficar mais um pouco',go:'Tenho que ir',bye:['mMe avisa quando chegar.'],late:['mAinda não foi dormir?','iJá vou.','mE quando é esse «já»?'],early:['mTão cedo?','iNão consegui dormir.','mEu também não.'],work:['mDia puxado?','iPuxado.','mSenta, descansa.'],rest:['mHoje não trabalha?','iEstou de folga.','mDevia ter dormido mais.'],
+  d:[['mJá comeu?','iJá.','mComeu o quê?','i…Miojo.','mIsso não é comida.'],['mEstá precisando de dinheiro?','iNão.','mSe precisar, fala.'],['mNão está com frio?','iNão.','mEu fico com frio só de olhar.'],['mO filho da vizinha já tem dois.','iAh.','mSó estou comentando.'],['mE aquela amizade sua?','iQual?','mNada, só perguntei.'],['mTem fruta na geladeira.','iDepois.','mJá está cortada.'],['mComo tira print?','iAperta os dois botões.','mApertei. Desligou.'],['mViu o vídeo que eu mandei?','iVi.','mEra sobre o quê?','i…'],['mQue horas você foi dormir?','iMeia-noite.','mVocê curtiu minha foto às duas.'],['mLeva comida.','iNão precisa.','mJá está no pote.'],['mSeu pai tinha mais cabelo que eu.','iE agora?','mAgora lava mais rápido.'],['mVocê disse que ia me dar uma casa.','iEu disse?','mTinha seis anos.'],['mVocê emagreceu?','iNão.','mEntão engordou.'],['mE o trabalho?','iTudo bem.','mEsse «tudo bem» eu conheço.'],['mNão mexi no seu quarto.','iSério?','mSó joguei fora umas coisinhas.'],['mCadê o controle?','iNa sua mão.','mAh.'],['mVocê odiava lavar o cabelo.','iNão odeio mais.','mQuem lavava era eu.'],['mQuando você volta?','iMês que vem, acho.','mSem pressa. Quando der.']],
+  me:['mOlha, você também tem um.','iMentira.','mNão se mexe. Uma moeda.'],k:{10:'mAinda está tirando?',25:'mVou ficar careca.',50:'mCinquenta moedas. Que negócio.',100:'mChega, não tenho como pagar.'}},
+ label:'Português',name:'Uma moeda por fio',tl:[['','Uma moeda'],['','por fio','_']],mo:n=>n+(n===1?' moeda':' moedas'),pull:'Pegue o fio branco e puxe',sound:'Som',lang:'Idioma',games:'Mais jogos',hair:'Dedos',comb:'Pente',close:'Fechar',done:'Pronto',send:'Mandar pra mãe',save:'Salvar a imagem',again:'De novo',copied:'Copiado. Cole pra ela',saved:'Segure a imagem para salvar',mom:'Mãe',from:'Continuar de {y}',over:'Começar de novo',
+ sh:'Mãe, tirei {n} fios brancos seus e você disse que guardava as moedas. Neste fim de semana eu vou pra casa buscar.',im:['Em {y} anos, tirei {n} fios brancos da minha mãe.','{m}. Ela diz que está guardando.'],
+ wrong:['Ai! Esse era preto!','Preto desconta.','Foi de propósito.'],idle:['Achou?','Dormiu?'],hol:['','Dia das Mães','','','','','',''],
+ c:[{cap:'1996. Eu tinha seis anos.',s:['mTira meus cabelos brancos. Uma moeda cada.'],tip:'Pegue o fio branco e puxe',p:{1:['mTem certeza que era branco?'],2:['mDeve ter mais um.']},e:['m{m}. A mãe guarda pra você.'],o:'Naquele verão, ela só tinha três.'},
+  {cap:'1999. Dia das Mães.',s:['iHoje tem desconto.','mFicam escondidos. Abre o cabelo.'],tip:'Abra o cabelo com o dedo',p:{3:['iQue tal cinco moedas cada?','mEntão eu peço pro seu pai.']},e:['m{m}. Eu guardo pra você.'],o:'Nunca perguntei onde ela guardava.'},
+  {cap:'2002. Logo depois do permanente.',s:['mCustou caro. Cuidado.'],p:{2:['mNão vai me alisar!'],5:['mPsiu, estão sorteando.']},e:['mNada. {m}, eu guardo.'],o:'Foi o ano em que larguei o banquinho.'},
+  {cap:'2005. Depois das provas.',s:[],tip:'Puxe devagar, sem acordar',w:['Hmm…','Não estou dormindo. Só descansando os olhos.','Que horas são?'],p:{},e:[],o:'Só estava descansando os olhos. Por duas horas.'},
+  {cap:'2009. Um fim de semana em casa.',s:['mPintei. Nem dá pra notar, né?','iNem dá pra notar.'],p:{2:['mEntão o que você está tirando?'],7:['mVocê demorou tanto que cresceram de novo.']},e:['mChega. Vem comer.'],o:'Eu voltava uma vez por mês. Eles cresciam mais rápido.'},
+  {cap:'2014. Fim do feriado.',s:['mQue horas é o seu ônibus?','iSeis e dez.','mEntão só uns poucos.'],p:{},e:['mVai, vai, senão perde. Tem fruta na sacola.'],o:'Na sacola: fruta, sopa e, não sei por quê, lenços.'},
+  {cap:'2020. Pela tela.',s:['mAlô? Está me vendo?','iMãe, só vejo seu cabelo.','mE agora?','i…Mais perto.','mTudo bem. Sei que você está na correria.'],p:{},e:[],o:'Dois anos sem voltar. Nem um fio.'},
+  {cap:'Hoje.',s:['mDeixa. Já são muitos.','iEntão eu penteio.'],tip:'Penteie devagar',p:{1:['mAntes era eu que penteava você.'],2:['mVocê não parava um minuto.'],3:['mQue gostoso.']},e:[],o:''}],
+ f:['Em {y} anos, tirei {n} fios brancos dela.','{m}. Ela diz que está guardando pra mim.','Ela tem uns cem mil fios. Nesse ritmo, eu teria que voltar pra casa mais {t} vezes.','Não precisa terminar.','É só voltar pra casa.']},
+id:{st:{b:'Duduk sebentar lagi',go:'Aku pamit dulu',bye:['mHati-hati. Kabari kalau sudah sampai.'],late:['mKok belum tidur?','iSebentar lagi.','mSebentar itu jam berapa?'],early:['mPagi sekali bangunnya.','iNggak bisa tidur.','mIbu juga.'],work:['mBaru pulang kerja?','iIya.','mCapek, ya. Duduk dulu.'],rest:['mHari ini nggak kerja?','iLibur.','mKok nggak tidur lebih lama.'],
+  d:[['mSudah makan?','iSudah.','mMakan apa?','i…Mi instan.','mItu bukan makan.'],['mUangmu cukup?','iCukup.','mKalau kurang, bilang.'],['mJangan lupa bawa payung.','iNggak hujan.','mNanti hujan.'],['mAnak tetangga sudah punya dua.','iOh.','mIbu cuma cerita.'],['mTemanmu yang waktu itu gimana?','iYang mana?','mNggak, cuma tanya.'],['mAda buah di kulkas.','iNanti.','mSudah Ibu potong.'],['mCara screenshot gimana?','iTekan dua-duanya.','mSudah. Malah mati.'],['mVideo dari Ibu sudah ditonton?','iSudah.','mIsinya apa?','i…'],['mSemalam tidur jam berapa?','iJam dua belas.','mJam dua kamu nge-like foto Ibu.'],['mBawa lauk, ya.','iNggak usah.','mSudah Ibu bungkus.'],['mDulu rambut Bapak lebih lebat dari Ibu.','iSekarang?','mSekarang keramasnya cepat.'],['mKatanya mau belikan Ibu rumah.','iKapan aku bilang?','mWaktu umur enam tahun.'],['mKamu kurusan, ya?','iNggak.','mBerarti gemukan.'],['mKerjaan gimana?','iBaik.','mNadanya kok nggak baik.'],['mKamarmu nggak Ibu apa-apakan.','iBeneran?','mCuma buang sedikit.'],['mRemote di mana?','iDi tangan Ibu.','mOh.'],['mDulu kamu paling takut keramas.','iSekarang nggak.','mYang ngeramasin Ibu, lho.'],['mKapan pulang lagi?','iBulan depan, mungkin.','mNggak apa-apa. Kalau sempat saja.']],
+  me:['mEh, kamu juga ada satu.','iMasa?','mJangan gerak. Seratus.'],k:{10:'mMasih dicabut?',25:'mNanti Ibu botak.',50:'mLima ribu. Kaya kamu.',100:'mSudah, Ibu nggak sanggup bayar.'}},
+ label:'Indonesia',name:'Seratus Sehelai',tl:[['','Seratus'],['','Sehelai','_']],mo:n=>'Rp'+String(n*100).replace(/\B(?=(\d{3})+$)/g,'.'),pull:'Jepit yang putih, lalu tarik',sound:'Suara',lang:'Bahasa',games:'Game lain',hair:'Jari',comb:'Sisir',close:'Tutup',done:'Selesai',send:'Kirim ke Ibu',save:'Simpan gambar',again:'Ulangi',copied:'Tersalin. Tempel dan kirim',saved:'Tekan lama gambarnya untuk menyimpan',mom:'Ibu',from:'Lanjut dari {y}',over:'Mulai lagi',
+ sh:'Bu, dulu aku cabut {n} helai uban Ibu, katanya uangnya disimpankan. Akhir pekan ini aku pulang mengambilnya.',im:['Selama {y} tahun, aku cabut {n} helai uban Ibu.','{m}. Katanya masih disimpan.'],
+ wrong:['Aduh! Itu yang hitam!','Yang hitam potong uang.','Sengaja, ya?'],idle:['Ketemu?','Ketiduran?'],hol:['','Hari Ibu','','','','','',''],
+ c:[{cap:'1996. Umurku enam tahun.',s:['mCabutin uban Ibu. Seratus sehelai.'],tip:'Jepit yang putih, lalu tarik',p:{1:['mYakin itu uban?'],2:['mPasti masih ada satu.']},e:['m{n} helai, {m}. Ibu simpankan dulu, ya.'],o:'Waktu itu ubannya cuma tiga.'},
+  {cap:'1999. Hari Ibu.',s:['iHari ini diskon.','mSembunyi di dalam. Sibak rambutnya.'],tip:'Sibak rambut dengan jari',p:{3:['iLima ratus sehelai, gimana?','mKalau gitu Ibu minta Bapak saja.']},e:['m{m}. Ibu simpan dulu.'],o:'Aku tak pernah tanya disimpan di mana.'},
+  {cap:'2002. Habis dikeriting.',s:['mIni mahal. Hati-hati.'],p:{2:['mJangan dilurusin!'],5:['mSst, lagi diundi.']},e:['mNggak dapat. {m}, Ibu simpan.'],o:'Sejak tahun itu aku tak perlu bangku lagi.'},
+  {cap:'2005. Selesai ujian.',s:[],tip:'Tarik pelan, jangan sampai bangun',w:['Hmm…','Nggak tidur. Cuma merem.','Jam berapa ini?'],p:{},e:[],o:'Katanya cuma merem. Dua jam.'},
+  {cap:'2009. Pulang akhir pekan.',s:['mSudah disemir. Nggak kelihatan, kan?','iNggak kelihatan.'],p:{2:['mTerus itu kamu cabut apa?'],7:['mKamu lama nggak pulang, tumbuh lagi.']},e:['mSudah, makan dulu.'],o:'Pulang sebulan sekali. Ubannya tumbuh lebih cepat.'},
+  {cap:'2014. Liburan selesai.',s:['mKeretamu jam berapa?','iEnam lewat sepuluh.','mYa sudah, sedikit saja.'],p:{},e:['mSana, nanti ketinggalan. Ada buah di tas.'],o:'Isi tasnya: buah, sup, dan entah kenapa, tisu.'},
+  {cap:'2020. Lewat layar.',s:['mHalo? Kelihatan nggak?','iBu, cuma kelihatan rambut.','mKalau begini?','i…Makin dekat.','mNggak apa-apa. Ibu tahu kamu sibuk.'],p:{},e:[],o:'Dua tahun tak bisa pulang. Sehelai pun tidak.'},
+  {cap:'Hari ini.',s:['mNggak usah dicabut. Sudah kebanyakan.','iKalau gitu aku sisirin.'],tip:'Sisir pelan-pelan',p:{1:['mDulu Ibu yang nyisirin kamu.'],2:['mKamu nggak pernah bisa diam.'],3:['mEnak.']},e:[],o:''}],
+ f:['Selama {y} tahun, aku cabut {n} helai ubannya.','{m}. Katanya masih disimpan.','Rambutnya kira-kira seratus ribu helai. Kalau begini terus, aku harus pulang {t} kali lagi.','Tak perlu sampai habis.','Pulang saja.']}};
+const LG=Object.keys(TX_),tr_=(k,o)=>{let s=TX_[sv.lang][k];for(const q in o||{})s=s.replace('{'+q+'}',o[q]);return s},fill=(s,o)=>{for(const q in o)s=s.replace('{'+q+'}',o[q]);return s};
+const guess=L=>{for(const l of L){const s=String(l).toLowerCase();if(s.startsWith('zh'))return'zh-TW';for(const k of['ja','es','pt','id','en'])if(s.startsWith(k))return k;if(s.startsWith('in'))return'id'}return'en'};
+/* the leaf of the calendar for each chapter; the last one is whatever day it is when somebody plays */
+const DAYS=[[1996,8,17],[1999,5,9],[2002,2,8],[2005,7,24],[2009,10,31],[2014,2,3],[2020,10,1],null];
+
+/* ---------- the room behind her, always out of focus: big soft shapes, painted small and blown up; then the cloth on her shoulders ---------- */
+const to_=(c,w,h)=>{const d=mk(w,h),y=d.getContext('2d');y.imageSmoothingEnabled=true;y.imageSmoothingQuality='high';y.drawImage(c,0,0,d.width,d.height);return d};
+// down in halves and up again in halves: a cheap, very smooth lens blur
+const soft=(w,h,f,n=3)=>{let c=mk(w,h);f(c.getContext('2d'),w,h);const o=c;for(let k=0;k<2;k++){let a=k?c:o,W=w,H=h;for(let i=0;i<n;i++){W/=2;H/=2;a=to_(a,W,H)}for(let i=0;i<n;i++){W*=2;H*=2;a=to_(a,W,H)}c=a}return c};
+const RR=(x,a,b,w,h,r,c)=>{x.fillStyle=c;x.beginPath();x.roundRect(a,b,w,h,r);x.fill()},CI=(x,a,b,r,c)=>{x.fillStyle=c;x.beginPath();x.arc(a,b,r,0,TAU);x.fill()},GR=(x,a,b,c,d,s)=>{const g=x.createLinearGradient(a,b,c,d);s.forEach((q,i)=>g.addColorStop(Array.isArray(q)?q[0]:i/(s.length-1),Array.isArray(q)?q[1]:q));return g};
+/* every room is drawn in units of 200 x 150 */
+const ROOM={
+ 0:x=>{x.fillStyle=GR(x,0,0,0,90,['#b59a68','#8f744a']);x.fillRect(0,0,200,150);RR(x,8,-6,46,52,1,'#5c6f52');RR(x,12,-2,18,44,1,'#e9b36a');RR(x,33,-2,18,44,1,'#efc07c');for(let i=0;i<5;i++)RR(x,10+i*9,-4,1.6,50,0,'#33492f');RR(x,-4,46,210,40,2,'#4a2c18');RR(x,66,-6,70,50,5,'#2a211c');RR(x,71,-3,54,39,7,'#a9c9ea');RR(x,82,6,18,24,4,'#e8d8c4');RR(x,102,2,16,14,3,'#6f8fc0');RR(x,150,-4,20,26,1,'#d9d2c0');RR(x,150,-4,20,7,1,'#b03a32');CI(x,178,30,15,'#7fb0a0');CI(x,178,30,5,'#e6e9e2')},
+ 1:x=>{x.fillStyle=GR(x,0,0,200,0,['#f2ead4','#d6c9a8','#a8997a']);x.fillRect(0,0,200,150);RR(x,4,-8,72,62,1,'#fffaf0');RR(x,38,-8,3,62,0,'#b7a98a');for(const[a,c]of[[12,'#e58f8f'],[26,'#8fb7d8'],[46,'#f0d48a'],[60,'#a9cfa6']])RR(x,a,6,11,26,2,c);RR(x,84,-4,40,30,1,'#8c6b48');RR(x,88,0,32,22,1,'#d9a8a0');CI(x,150,24,13,'#5f8a55');CI(x,162,14,11,'#76a066');CI(x,140,12,9,'#6c9660');RR(x,142,34,20,16,2,'#a2583a');RR(x,-4,54,210,40,0,'#8a6f4c')},
+ 2:x=>{x.fillStyle=GR(x,0,0,0,90,['#5a3a4c','#3c2734']);x.fillRect(0,0,200,150);RR(x,54,-10,92,56,4,'#1c1620');RR(x,59,-6,82,47,4,'#3558b8');const C=['#ffd84a','#ff6a5a','#6be08a','#ffffff','#ff9ad0','#7ad0ff'];for(let i=0;i<22;i++)CI(x,64+hash(i)*72,-2+hash(i+40)*38,3.6+hash(i+9)*2.6,C[i%6]);RR(x,-4,46,210,40,2,'#2e1a1a');RR(x,16,8,16,32,2,'#c22a2a');CI(x,24,2,7,'#ffcf6a');RR(x,162,10,22,30,2,'#6b4a3a');CI(x,173,4,10,'#ffb86a')},
+ 3:x=>{x.fillStyle=GR(x,0,0,200,30,['#f6cf86','#d79a55','#8a5c34']);x.fillRect(0,0,200,150);for(let i=0;i<9;i++)RR(x,2+i*11,-6,6,64,1,i%2?'#ffe6ae':'#eab56c');RR(x,-6,36,212,70,14,'#7a4a34');RR(x,-6,30,212,16,8,'#94603f');RR(x,120,-6,26,34,2,'#5f7f86');CI(x,170,8,14,'#c9d6cf');CI(x,170,8,4,'#6d7a76')},
+ 4:x=>{x.fillStyle=GR(x,0,0,0,80,['#cdd8cf','#a9b5ab']);x.fillRect(0,0,200,150);RR(x,58,-4,84,44,2,'#15181c');RR(x,61,-1,78,38,1,'#28343f');RR(x,70,6,24,20,2,'#46606e');RR(x,10,-6,34,48,1,'#33414f');for(let i=0;i<16;i++)CI(x,11+hash(i)*32,-4+hash(i+7)*44,1.6+hash(i+3),'#9fb6c8');RR(x,-4,44,210,40,0,'#7d6a55');RR(x,160,14,18,28,2,'#e4e0d2');CI(x,169,6,8,'#f8f4e6')},
+ 5:x=>{x.fillStyle=GR(x,0,0,200,0,['#5d3b33','#9a5a3c','#f0a050']);x.fillRect(0,0,200,150);RR(x,104,-8,58,90,1,'#ffc070');RR(x,108,-8,50,90,1,'#ffd79a');RR(x,112,34,22,40,3,'#b52a2e');RR(x,116,26,14,10,2,'#7a1c20');RR(x,20,-4,30,34,1,'#c7362e');RR(x,27,2,16,22,1,'#f0c04a');CI(x,78,12,11,'#efe6d6');CI(x,78,12,8.6,'#fffaf0');RR(x,77.2,5,1.6,8,0,'#3a2a22');RR(x,78,11.2,6,1.6,0,'#3a2a22');RR(x,-4,60,210,40,0,'#4a2c22')},
+ 6:x=>{x.fillStyle='#26292e';x.fillRect(0,0,200,150);RR(x,0,0,200,60,0,'#3a4048')},
+ 7:x=>{x.fillStyle=GR(x,0,0,0,80,['#fbf4dc','#e3ecc8','#b9cfa0']);x.fillRect(0,0,200,150);for(let i=0;i<30;i++)CI(x,hash(i)*200,-6+hash(i+50)*56,6+hash(i+20)*9,['#8fb56f','#a9c987','#6f9a58','#c9dca6'][i%4]);for(let i=0;i<12;i++)CI(x,hash(i+77)*200,hash(i+90)*44,2.5+hash(i+5)*3,'#fffbe8');RR(x,-4,48,210,40,0,'#cbb893');CI(x,30,24,8,'#e99a8a');CI(x,170,30,7,'#f0b7a4')}};
+const CLOTH={};const cloth=i=>{const y=DAYS[i]?DAYS[i][0]:2026;if(i===6)return Promise.resolve(null);if(CLOTH[y])return CLOTH[y];return CLOTH[y]=new Promise(r=>{const m=new Image();m.onload=()=>r(m);m.onerror=()=>r(null);m.src=ART[y]||`s_${y}.webp`})};
+function room(i,img){const small=(window.devicePixelRatio||1)<1.4&&innerWidth<900?.6:1,W=Math.round(1600*small),H=Math.round(1200*small),c=mk(W,H),x=c.getContext('2d'),s=soft(400,300,(q,w)=>{q.scale(w/200,w/200);ROOM[i===8?night_()?3:7:i](q)},i===7||i===8&&!night_()?3:4);x.imageSmoothingQuality='high';x.drawImage(s,0,0,W,H);if(i===8&&night_()){x.fillStyle='#1a0f0a66';x.fillRect(0,0,W,H)}
+ // bright spots stay round, like in a real lens
+ x.globalCompositeOperation='screen';for(let k=0;k<9;k++){const a=hash(k*3+i*17)*W,b=hash(k*5+i*11)*H*.30,r=W*(.012+.016*hash(k+i));x.globalAlpha=.10+.10*hash(k*7+i);x.fillStyle='#ffe9c4';x.beginPath();x.arc(a,b,r,0,TAU);x.fill()}x.globalAlpha=1;x.globalCompositeOperation='source-over';
+ if(img){x.fillStyle=GR(x,0,H*.55,0,H,['#00000000','#0006']);x.fillRect(0,H*.55,W,H*.45);x.drawImage(img,-W*.07,H*.435,W*1.14,H*.565)}return c}
+
+/* ---------- sound: three files, nothing is synthesised here ---------- */
+let AC_,mst,musB,ambB,sndb=null,ambf=null,musf=null,MU=null,AM=null,lastSq=0;const quiet_=()=>sv.mute||PF.muted(),vol=()=>quiet_()?0:.8,OUT_=.60,AMB_=1,ROOM_=[.70,.52,.66,.78,.80,.74,.95,.50];
+const rr=(a,b)=>a+Math.random()*(b-a),one=(k,n)=>k+(Math.random()*n|0);
+const decode=async u=>{const r=await fetch(u);if(!r.ok)throw 0;const b=await r.arrayBuffer(),OC=window.OfflineAudioContext||window.webkitOfflineAudioContext,d=new OC(1,1,44100);return new Promise((ok,no)=>{const p=d.decodeAudioData(b,ok,no);if(p&&p.catch)p.catch(no)})};
+const getFile=async u=>{for(let k=0;k<3;k++)try{return await decode(u)}catch(e){await new Promise(r=>setTimeout(r,900))}return null};
+async function getSound(){sndb=await getFile('s.mp3');if(!sndb)return;const s=sndb.getChannelData(0),sr=sndb.sampleRate;for(const n in SLOT){const q=SLOT[n];q[2]=q[0];for(let i=Math.max(0,Math.floor((q[0]-.05)*sr));i<(q[0]+.1)*sr;i++)if(Math.abs(s[i])>.010){q[2]=Math.max(0,i/sr-.001);break}}
+ ambf=await getFile('a.mp3');if(wantA!=null){const w=wantA;wantA=null;amb(w)}musf=await getFile('m.mp3');if(wantM){const w=wantM;wantM=0;music(w)}}
+let wantA=null,wantM=0;const mixer=A=>{const c=A.createDynamicsCompressor(),o=A.createGain(),g=A.createGain();c.threshold.value=-12;c.knee.value=8;c.ratio.value=8;c.attack.value=.002;c.release.value=.12;o.gain.value=OUT_;g.gain.value=vol();g.connect(c);c.connect(o);o.connect(A.destination);return g};
+function wake(){if(AC_){if(AC_.state!=='running')AC_.resume();return}try{AC_=new(window.AudioContext||window.webkitAudioContext)({latencyHint:'interactive'});mst=mixer(AC_);musB=AC_.createGain();musB.gain.value=0;musB.connect(mst);ambB=AC_.createGain();ambB.gain.value=AMB_;ambB.connect(mst)}catch(e){AC_=null}if(AC_){if(wantA!=null){const w=wantA;wantA=null;amb(w)}if(wantM){const w=wantM;wantM=0;music(w)}}}
+const mute=()=>{if(mst){mst.gain.cancelScheduledValues(0);mst.gain.setTargetAtTime(vol(),AC_.currentTime,.02)}},hush=()=>{if(mst){mst.gain.cancelScheduledValues(0);mst.gain.value=0}};PF.onMute=mute;
+function snd(k,rate=1,v=1,at=0,pan=0){if(!AC_||!sndb||!SLOT[k]||quiet_())return;const q=SLOT[k],s=AC_.createBufferSource(),g=AC_.createGain();s.buffer=sndb;s.playbackRate.value=rate;g.gain.value=v;s.connect(g);if(pan&&AC_.createStereoPanner){const p=AC_.createStereoPanner();p.pan.value=clamp(pan,-1,1);g.connect(p);p.connect(mst)}else g.connect(mst);try{s.start(AC_.currentTime+at,q[2]??q[0],q[1])}catch(e){}}
+function loop_(buf,q,to){const s=AC_.createBufferSource();s.buffer=buf;s.loop=true;s.loopStart=q[0];s.loopEnd=q[0]+q[1];const g=AC_.createGain();g.gain.value=0;s.connect(g);g.connect(to);s.start(0,q[0]+(to===ambB?Math.random()*q[1]*.8:0));return{s,g}}
+const fadeOut=(o,d)=>{if(!o)return;const t=AC_.currentTime;o.g.gain.cancelScheduledValues(t);o.g.gain.setTargetAtTime(0,t,d/3);try{o.s.stop(t+d*2)}catch(e){}};
+/* the room she sits in */
+function amb(i){if(i===8)i=night_()?3:7;if(!AC_||!ambf){wantA=i;return}fadeOut(AM,.8);AM=null;if(i<0)return;const o=loop_(ambf,LOOP['a'+i],ambB);o.g.gain.setTargetAtTime(ROOM_[i],AC_.currentTime+.1,.6);AM=o}
+/* the waltz, only at the end */
+function music(v){if(!AC_||!musf){wantM=v;return}const t=AC_.currentTime;if(!v){fadeOut(MU,2);MU=null;return}if(!MU){MU=loop_(musf,LOOP.m,mst)}MU.g.gain.cancelScheduledValues(t);MU.g.gain.setTargetAtTime(v,t,1.4)}
+let buzz=0;const vib=ms=>{if(sv.mute||!navigator.vibrate||!TOUCH)return;const t=performance.now();if(t<buzz)return;buzz=t+(Array.isArray(ms)?120:ms+22);try{navigator.vibrate(ms)}catch(e){}};
+
+/* ---------- thirty years, one head of hair ---------- */
+const cv=$('c'),fx=$('fx'),fc=fx.getContext('2d'),KEY='nickel9';let sv={v:1,lang:'',mute:false,ch:0,n:0,runs:0,best:0,s:0},st='boot',ch=-1,H=null,bgc=null,GT=0,pt=0,act=3,paused=false,dprK=1,slowN=0,fsum=0,fn=0,LOST=0,TK=0,dim=1,dimT=1,shake=[0,0],V=null,D=1;
+const load=()=>{try{const s=JSON.parse(PF.get(KEY)||'null');if(s&&s.v)sv={...sv,...s}}catch(e){}},save=()=>{try{PF.set(KEY,JSON.stringify(sv))}catch(e){}};PF.late=o=>{if(!o||!o.v)return;sv.runs=Math.max(sv.runs,o.runs||0);sv.best=Math.max(sv.best,o.best||0);sv.s=Math.max(sv.s,o.s||0);if(ch<1&&(o.ch||0)>sv.ch){sv.ch=o.ch;sv.n=o.n||0}save()};
+/* what her hair was like in each year: length, thickness, how many, curl, colour, shine, light */
+const Y=[
+ {len:720,w:2.1,n:15000,gray:0,curl:[4,.010,0,2],base:[.062,.047,.042],tip:[.090,.060,.048],root:[.055,.043,.038],gloss:.24,ring:1.5,lit:[1,.88,.72],tint:[1.02,1,.94],lamp:[.16,-.70,.62,1],tv:[.50,.72,1]},
+ {len:560,w:2.1,n:15000,gray:0,curl:[6,.012,0,2],base:[.055,.042,.036],tip:[.085,.058,.045],root:[.05,.04,.034],gloss:.30,ring:1.2,lit:[1,.95,.88],tint:[1.04,1.02,1],lamp:[-.42,-.60,.66,1.05]},
+ {len:560,w:2.2,n:11500,seg:32,gray:0,curl:[19,.047,.8,3],base:[.085,.048,.036],tip:[.125,.068,.046],root:[.07,.045,.035],gloss:.36,ring:.35,splay:4,keep:.34,skin:.78,lit:[1,.86,.86],tint:[1.03,.98,1.03],lamp:[.10,-.72,.62,1],tv:[.55,.62,1]},
+ {len:520,w:2.1,n:14500,gray:0,curl:[8,.014,.1,2],base:[.062,.046,.038],tip:[.10,.064,.046],root:[.06,.045,.038],gloss:.40,ring:.8,lit:[1,.84,.62],tint:[1.05,1,.90],lamp:[-.55,-.45,.66,1.05]},
+ {len:470,w:2.1,n:14000,gray:.030,gk:2,rootLen:.13,curl:[7,.014,.1,2],base:[.20,.098,.050],tip:[.25,.128,.066],root:[.085,.062,.050],gloss:.42,ring:.9,lit:[.94,1,.98],tint:[.99,1.01,1.0],lamp:[.05,-.72,.66,1]},
+ {len:330,w:2.1,n:14000,gray:.14,curl:[7,.017,.1,2],base:[.080,.062,.052],tip:[.105,.078,.062],root:[.075,.06,.05],gloss:.30,ring:.35,lit:[1,.89,.74],tint:[1.05,1,.93],lamp:[.55,-.45,.66,1.05]},
+ {len:300,w:2.1,n:12000,gray:.42,curl:[8,.018,.1,2],base:[.10,.08,.07],tip:[.12,.095,.08],root:[.09,.075,.065],gloss:.26,ring:.2,lit:[.88,.94,1],tint:[.98,1,1.04],lamp:[.10,-.60,.72,1],grain:.12},
+ {len:270,w:2.0,n:13000,gray:.90,curl:[8,.020,.12,2],base:[.20,.185,.17],tip:[.24,.22,.20],root:[.18,.165,.15],gloss:.20,ring:.12,lit:[1,.97,.90],tint:[1.03,1.02,.98],lamp:[-.40,-.58,.68,.98],mess:44}];
+Y.push({...Y[7],n:12000,len:285,mess:30});
+const night_=()=>{const h=new Date().getHours();return h>=18||h<6},comb=()=>ch===7||ch===8&&tool===1;let tool=0;
+/* the white ones that count, in the years when they still could be counted: root x, y, how deep, how long */
+const WH_=[[[1058,352,-.4,470],[938,470,-.4,500],[1072,640,-.4,430]],
+ [[1090,420,.22,460],[905,400,.22,440],[960,560,.24,440],[1110,600,.22,400],[1015,700,.25,400],[870,610,.20,400],[1150,480,.18,420],[960,340,.24,420]],
+ [[1080,380,.16,430],[920,430,.18,420],[1010,590,.20,420],[1130,560,.14,400],[880,570,.14,400],[950,700,.18,380],[1085,720,.18,380]],
+ [[1070,400,.20,430],[930,390,.20,430],[985,600,.22,420],[1100,560,.18,400],[890,540,.18,400],[1040,730,.20,380]]];
+const GOAL=[3,8,7,6,12,999,0,0,1e9];
+const wait=s=>{const k=TK,t=GT+s;return new Promise(r=>Q.push([t,k,r]))},Q=[],later=(s,f)=>{const k=TK;Q.push([GT+s,k,f])};
+function tickQ(){for(let i=0;i<Q.length;i++){const q=Q[i];if(q[1]!==TK){Q.splice(i--,1);continue}if(GT>=q[0]){Q.splice(i--,1);q[2]()}}}
+const until=f=>{const k=TK;return new Promise(r=>{const g=()=>{if(k!==TK)return;if(f())r();else Q.push([GT+.05,k,g])};g()})};
+/* ---- seeing */
+function size(){const d=Math.min(devicePixelRatio||1,2)*dprK*(ch===6?.34:1);cv.width=Math.round(innerWidth*d);cv.height=Math.round(innerHeight*d);D=Math.min(devicePixelRatio||1,2);fx.width=Math.round(innerWidth*D);fx.height=Math.round(innerHeight*D);view();act=2}
+function view(){const W=cv.width,Hh=cv.height,z=zoom_;let s=Math.max(Math.min(W/660,Hh/1000),W/WW,Hh/WH)*z;const vw=W/s,vh=Hh/s,ay=innerWidth>innerHeight?600:690;V={s,x:cl(1000+zx_-vw/2,0,WW-vw),y:cl(ay+zy_-vh/2,0,WH-vh),vw,vh};V.k=innerWidth/vw}
+let zoom_=1,zx_=0,zy_=0;
+const toW=(sx,sy)=>[V.x+sx/V.k,V.y+sy/V.k],toS=(x,y)=>[(x-V.x)*V.k,(y-V.y)*V.k];
+function draw(T){const w=cv.width,h=cv.height,vv=[V.x+V.vw/2-shake[0],V.y+V.vh/2-shake[1],2/V.vw,-2/V.vh],h_=H,tv=h_.tv?[...h_.tv,(.42+.30*Math.sin(T*7.1)*Math.sin(T*3.3)+.2*Math.sin(T*17))*1.0]:[0,0,0,0];
+ gl.viewport(0,0,w,h);gl.activeTexture(gl.TEXTURE0);gl.useProgram(PB.p);gl.bindVertexArray(bQuad);gl.bindTexture(gl.TEXTURE_2D,TXB);gl.uniform4fv(PB.u.view,vv);gl.uniform3f(PB.u.lit,1,1,1);{const k=h_.skin||1;gl.uniform3f(PB.u.skin,.74*k*mx(1,h_.lit[0],.45),.615*k*mx(1,h_.lit[1],.45),.56*k*mx(1,h_.lit[2],.45))}gl.uniform1f(PB.u.gray,h_.gray);gl.uniform4fv(PB.u.tv,tv);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+ gl.useProgram(PH.p);gl.bindVertexArray(VH);gl.bindTexture(gl.TEXTURE_2D,TXD);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,GX,GY,0,gl.RGBA,gl.UNSIGNED_BYTE,GB);
+ const u=PH.u;gl.uniform4fv(u.view,vv);gl.uniform4fv(u.curl,h_.curl);gl.uniform1f(u.T,T);gl.uniform2f(u.px,1/V.s,0);gl.uniform3fv(u.base,h_.base);gl.uniform3fv(u.tip,h_.tip);gl.uniform3fv(u.root,h_.root);gl.uniform1f(u.rootLen,h_.rootLen||.02);gl.uniform1f(u.fade,1);gl.uniform1f(u.gloss,h_.gloss);gl.uniform1f(u.ring,h_.ring||0);gl.uniform1f(u.mess,h_.mess||0);gl.uniform1f(u.keep,h_.keep||.07);gl.uniform4fv(u.lamp,h_.lamp);gl.uniform3fv(u.lit,h_.lit);gl.uniform4fv(u.tv,tv);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,SEG*2+2,NH);
+ const t=h_.tint;grade(RM?0:Math.floor(T*12)/12,{tint:[t[0]*dim,t[1]*dim,t[2]*dim],grain:h_.grain!=null?h_.grain:.045})}
+let HL=[1,1,1],artN=0;async function scene(i){const id=++artN;ch=i;H=Y[Math.max(0,i)];if(i===8){const n=night_();H={...H,lit:n?[1,.86,.66]:H.lit,tint:n?[1.0,.93,.82]:H.tint,lamp:n?[.34,-.58,.70,.98]:H.lamp}}const im=await cloth(Math.max(0,i));if(id!==artN)return false;HL=H.lit.map(v=>v*(i===2?.92:1));bgc=room(Math.max(0,i),im);gl.bindTexture(gl.TEXTURE_2D,TXB);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,bgc);
+ G.fill(0);NT.fill(i===7?0:i===8?.55:1);strip(H.seg||15);const h={...H,white:(WH_[Math.max(0,i)]||[]).map(q=>({x:q[0],y:q[1],d:q[2],len:q[3]}))};if(H.gk)h.kind=H.gk;const N=Math.round(H.n*[1,.8,.62,.5][slowN]*Math.min(1.25,innerWidth/innerHeight>1?1.0:1.08));grow({...h,w:H.w*[1,1.12,1.3,1.4][slowN]},N,5+i);
+ WS=ST.filter(s=>s[8]>.5&&!s.cp);for(const s of WS)s.on=1;zoom_=i===6?1.75:1;zx_=i===6?70:0;zy_=i===6?-60:0;relax(0);size();if(i<7)cloth(i+1);return true}
+let WS=[];
+/* ---- a single hair as a chain of beads, once a hand has hold of it */
+function chain(s,t,T){const n=17,L=s[2]*(s[9]===2?.8:1),P=[],o=[0,0,0];for(let i=0;i<n;i++){curveAt(s,i/(n-1),H.curl,T,o);P.push({x:o[0],y:o[1],px:o[0],py:o[1]})}return{s,P,L:L*.96/(n-1),La:0,k:Math.max(3,Math.round(t*(n-1))),root:[s[0],s[1]],free:0,t:0,black:s[8]<.5?1:0,dye:s[9]===2,w:s[7]}}
+function stepC(c,dt,fx_,fy_){const P=c.P,g=c.free?760:420,n=P.length,Ls=i=>i<c.k&&c.La||c.L;for(const p of P){const vx=(p.x-p.px)*.965,vy=(p.y-p.py)*.965;p.px=p.x;p.py=p.y;p.x+=vx;p.y+=vy+g*dt*dt}
+ const hold=()=>{if(!c.free){P[0].x=c.root[0];P[0].y=c.root[1]}if(fx_!=null){P[c.k].x=fx_;P[c.k].y=fy_}};
+ for(let it=0;it<12;it++){hold();
+  // a hair is springy: it bends in curves, never in corners
+  for(const[j,m,q]of[[2,1.9,.30],[4,3.3,.16]])for(let i=0;i+j<n;i++){const a=P[i],b=P[i+j],dx=b.x-a.x,dy=b.y-a.y,d=hyp(dx,dy)||1e-4,w=m*Ls(i);if(d<w){const f=(w-d)/d*.5*q;a.x-=dx*f;a.y-=dy*f;b.x+=dx*f;b.y+=dy*f}}
+  for(let i=1;i<n;i++){const a=P[i-1],b=P[i],dx=b.x-a.x,dy=b.y-a.y,d=hyp(dx,dy)||1e-4,f=(d-Ls(i-1))/d*.5;a.x+=dx*f;a.y+=dy*f;b.x-=dx*f;b.y-=dy*f}}hold()}
+/* ---- hands */
+let PT=null,PIN=null,FLY=[],DOT=null,idleT=0,got=0,black=0,comb_=0,wakeN=0,locked=true;
+function whiteAt(wx,wy,R){const o=[0,0,0];let b=null,bd=R;const many=WS.length>6000;for(const s of WS){if(!s.on||many&&s[3]<.6)continue;const tg=s[9]===1,rl=s[9]===2;if(Math.abs(s[0]-wx)>s[2]+R||wy<s[1]-R-60)continue;const m=rl?4:12;for(let i=1;i<=m;i+=many?2:1){const t=rl?i/m*.16:i/m*.8;curveAt(s,t,H.curl,GT,o);const d=hyp(o[0]-wx,o[1]-wy);if(d>=bd)continue;const seen=tg?s.top||o[2]>.24:s[3]>.60||o[2]>.26;if(!seen)continue;bd=d;b=[s,t]}}return b}
+function darkAt(wx,wy){const o=[0,0,0];let b=null,bd=16;for(let i=ST.length-1;i>0&&!b;i-=3){const s=ST[i];if(s[8]>.5||s.off||Math.abs(s[0]-wx)>s[2]||wy<s[1]-20)continue;for(let k=2;k<=8;k++){curveAt(s,k/10,H.curl,GT,o);if(hyp(o[0]-wx,o[1]-wy)<bd){b=[s,k/10];break}}}return b}
+function pinch(q,wx,wy){const[s,t]=q;setLen(s,0);s.off=1;PIN={c:chain(s,s[9]===2?Math.max(.3,t):t,GT),x:wx,y:wy,ten:0,v:0};const c=PIN.c;PIN.arm=Math.min(c.k*c.L,hyp(wx-s[0],wy-s[1])+16);PIN.g=[wx,wy];c.La=PIN.arm/c.k;snd(one('tug',3),rr(.9,1.1),.8);vib(4);tipOff();act=3}
+function down(id,sx,sy){wake();idleT=0;if(PT)return;const[x,y]=toW(sx,sy);PT={id,x,y,sx,sy,x0:x,y0:y,t:GT,go:0,v:0};if(ch===6){smudge(sx,sy);return}if(st==='title'){if(titleGrab(sx,sy))return;return}if(st!=='play'||locked||comb())return;const R=(TOUCH?25:17)/V.k,w=whiteAt(x,y,R);if(w)pinch(w,x,y)}
+function move(id,sx,sy){if(!PT||PT.id!==id)return;const[x,y]=toW(sx,sy),dx=x-PT.x,dy=y-PT.y,d=hyp(dx,dy),dt=Math.max(.008,GT-(PT.lt||GT-.016));PT.lt=GT;PT.v=mx(PT.v,d/dt,.35);PT.go+=d;act=3;idleT=0;
+ if(ch===6){if(PT.go>30/V.k){PT.go=0;smudge(sx,sy)}PT.x=x;PT.y=y;PT.sx=sx;PT.sy=sy;return}
+ if(PIN||TI&&TI.on){PT.x=x;PT.y=y;PT.sx=sx;PT.sy=sy;return}
+ if(d>.5&&(st==='play'||st==='title')){if(comb())combing(PT.x,PT.y,x,y,d,PT.v);else{push(PT.x,PT.y,x,y,165,1);if(d>2&&GT-(PT.cs||0)>.20&&PT.v>90){PT.cs=GT;snd(one('comb',6),rr(.9,1.12),cl(PT.v/1400,.25,1),0,(x-1000)/700)}if(PT.go>120&&!locked)opened_=1}}
+ PT.x=x;PT.y=y;PT.sx=sx;PT.sy=sy}
+let opened_=0;
+// a finger that rests on the hair without moving has taken hold of one: a dark one, if there is no white one there
+function holding(){if(!PT||PIN||PT.dk||PT.id==='k'||st!=='play'||locked||ch===6||comb()||PT.go>7/V.k||GT-PT.t<.26)return;PT.dk=1;const w=whiteAt(PT.x,PT.y,34/V.k),q=w||darkAt(PT.x,PT.y);if(q)pinch(q,PT.x,PT.y)}
+function up(id){if(!PT||PT.id!==id)return;const p=PT;PT=null;wake();if(TI&&TI.on)titleLet();if(PIN){const c=PIN.c;if(c.free)fly(c);else{setLen(c.s,c.s[2]);c.s.off=0}PIN=null}act=3}
+/* it holds, it stretches, it lets go */
+function pull(dt){const p=PIN,c=p.c;if(!PT&&!c.free){return}p.x=PT?PT.x:p.x;p.y=PT?PT.y:p.y;if(c.free){stepC(c,dt,p.x,p.y);c.t+=dt;if(c.t>.42){fly(c);PIN=null}return}
+ const dx=p.x-c.root[0],dy=p.y-c.root[1],d=hyp(dx,dy)||1,mv=hyp(p.x-p.g[0],p.y-p.g[1]),out=d-p.arm,ex=Math.max(out,mv*.8-58),thr=ch===3?96:c.black?62:46;let fx_=p.x,fy_=p.y;
+ // whichever way the hand goes, the hair ends up straight
+ c.La=mx(p.arm,Math.min(p.arm,Math.max(30,d)),cl(mv/70,0,1))/c.k;if(ex>0&&out<=0){const n=Math.floor(ex/15);if(n>p.ten){p.ten=n;snd(one('tug',3),1+n*.12,.55+.1*n);vib(5)}}else if(out>0){const g=p.arm+16*(1-Math.exp(-out/26));fx_=c.root[0]+dx/d*g;fy_=c.root[1]+dy/d*g;const n=Math.floor(ex/15);if(n>p.ten){p.ten=n;snd(one('tug',3),1+n*.12,.55+.1*n);vib(5)}}else p.ten=0;
+ p.fx=fx_;p.fy=fy_;stepC(c,dt,fx_,fy_);p.ex=cl(ex/thr,0,1);if(ex>thr)pop_(c)}
+function pop_(c){const p=PIN;c.free=1;c.t=0;c.s.on=0;const a=c.P[0],dx=p.fx-a.x,dy=p.fy-a.y,d=hyp(dx,dy)||1;a.px=a.x-dx/d*13;a.py=a.y-dy/d*13;c.P[1].px=c.P[1].x-dx/d*8;c.P[1].py=c.P[1].y-dy/d*8;DOT={x:c.root[0],y:c.root[1],t:0};shake=[dx/d*(c.black?9:4),dy/d*(c.black?9:4)];
+ if(c.black){snd(one('ow',2),rr(.95,1.05),1);vib([22,30,22]);black++;later(.05,()=>speak('m'+TX_[sv.lang].wrong[(black-1)%3],0,1))}else{snd(one('pop',6),.92+.045*((got%8)),1);vib(16);if(ch===3&&PT&&PT.v>520)stir()}act=4}
+function stir(){wakeN++;shake=[14,8];snd('stir');const w=TX_[sv.lang].w||TX_[sv.lang].c[3].w;later(.35,()=>speak('m'+w[Math.min(2,wakeN-1)],0,1))}
+/* ---- off it goes, onto the calendar */
+function fly(c){const sit_=ch===8;let n=0;if(!c.black){n=++got;if(sit_)sv.s++;else sv.n++;save()}else if(ch>3&&!sit_&&got>0){got--;sv.n--;c.back=1;save()}FLY.push({c,t:0,from:c.P.map(p=>toS(p.x,p.y)),n,k:FLY.length});if(!c.black)count(n)}
+let onCount=null;const count=n=>{idleT=0;if(onCount)onCount(n)};
+/* ---- combing, the last time */
+const inHair=(i,j)=>{const x=(i+.5)*CELL,y=(j+.5)*CELL,u=(x-HX)/(RX*1.02),v=(y-HY-40)/(RY*1.10);return u*u+v*v<1};let neat=0;
+function combing(ax,ay,bx,by,d,v){if(locked)return;const R=118;for(let j=0;j<GY;j++)for(let i=0;i<GX;i++){const x=(i+.5)*CELL,y=(j+.5)*CELL,l2=(bx-ax)**2+(by-ay)**2||1,t=cl(((x-ax)*(bx-ax)+(y-ay)*(by-ay))/l2,0,1),e=hyp(x-ax-(bx-ax)*t,y-ay-(by-ay)*t);if(e<R){const k=j*GX+i;NT[k]=Math.min(1,NT[k]+(1-e/R)*Math.min(1,d/36)*.50)}}
+ push(ax,ay,bx,by,120,.16);if(GT-comb_>.36&&v>60){comb_=GT;snd(one('wood',4),rr(.92,1.08),cl(v/900,.3,1),0,(bx-1000)/700)}let a=0,n=0;for(let j=0;j<GY;j++)for(let i=0;i<GX;i++)if(inHair(i,j)&&inEgg((i+.5)*CELL,(j+.5)*CELL,.98)&&(i+.5)*CELL>V.x+20&&(i+.5)*CELL<V.x+V.vw-20){a+=NT[j*GX+i];n++}neat=a/n}
+
+/* ---------- words over the picture, the calendar, the telephone, the last page ---------- */
+const el=(t,o,...k)=>{const e=document.createElement(t);for(const a in o||{})if(a==='style')e.style.cssText=o[a];else if(a in e)e[a]=o[a];else e.setAttribute(a,o[a]);e.append(...k);return e},B=(t,f,c='')=>{const b=el('button',{className:'bt '+c,textContent:t});b.onclick=()=>{wake();snd('ui');f()};return b};
+const IC={sound:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',mute:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9.5l5 5M22 9.5l-5 5"/>',lang:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',hair:'<path d="M6.4 19.6C6 11.5 10 5.6 19.4 4"/><circle cx="6.4" cy="19.6" r="1.7"/>',comb:'<path d="M3 11.5V9.8C3 7 6.6 5.5 12 5.5s9 1.5 9 4.3v1.7zM4.6 11.5V19M8.3 11.5V19M12 11.5V19M15.7 11.5V19M19.4 11.5V19"/>',games:'<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>'};
+const icon=n=>`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+let sayT=0,sayQ=[],saying=null;
+/* a line of film subtitle; m is her, i is me. now=1 cuts in */
+function speak(s,min=0,now=0){if(now){sayQ=[];saying=null}const p={s,min};sayQ.push(p);return new Promise(r=>{p.r=r;const k=TK;p.k=k})}
+const lineTime=s=>{let n=0;for(const c of s)n+=c.charCodeAt(0)>0x2e80?.155:.056;return 1.15+n};
+function tickSay(dt){const e=$('say');if(saying){saying.t-=dt;if(saying.t<=0){const r=saying.r;saying=null;e.classList.remove('on');sayT=.16;if(r)r()}return}if(sayT>0){sayT-=dt;return}while(sayQ.length&&sayQ[0].k!==TK)sayQ.shift();const p=sayQ.shift();if(!p)return;saying=p;p.t=Math.max(p.min,lineTime(p.s));e.textContent=p.s.slice(1);e.className='on '+p.s[0]}
+const hushSay=()=>{sayQ=[];saying=null;$('say').className=''};
+const cap=(s,big)=>{const e=$('cap');e.className='';if(!s)return;void e.offsetWidth;e.textContent=big?s:s.length>13&&sv.lang==='ja'?s.replace('年、','年\n'):s.replace(/^(\d{4})\. /,'$1\n');e.className='on'+(big?' big':'')};
+/* the small moving hand that shows what to do once */
+let TIP=null;const tip=(k,s)=>{TIP={k,t:0};const e=$('tip');e.textContent=s;e.className='on'},tipOff=()=>{if(!TIP)return;TIP=null;$('tip').className=''};
+function ghost(x,dt){if(!TIP||PT)return;TIP.t+=dt;const T=TIP.t%2.6,u=T/2.6;let a,b,o=1;if(TIP.k==='pull'){const w=WS.find(s=>s.on&&(s.top||s[9]!==1));let p=[0,0,0];if(st==='title'&&TI){const w_=TI.x1-TI.x0;p=[TI.x1-.16*w_,TI.y];a=p;b=[p[0]+w_*.06,p[1]+Math.min(56,w_*.5)]}else{if(!w)return;curveAt(w,.62,H.curl,GT,p);a=toS(p[0],p[1]);const r=toS(w[0],w[1]),d=hyp(a[0]-r[0],a[1]-r[1])||1;b=[a[0]+(a[0]-r[0])/d*62,a[1]+(a[1]-r[1])/d*62]}}else if(TIP.k==='part'){const c=toS(1000,560);a=[c[0]-20,c[1]-20];b=[c[0]+Math.min(130,innerWidth*.3),c[1]+36]}else{const c=toS(1000,360);a=[c[0]-50,c[1]];b=[c[0]-80,c[1]+Math.min(260,innerHeight*.34)]}
+ const k=smooth(cl((u-.22)/.5,0,1));o=u<.12?u/.12:u>.84?(1-u)/.16:1;const X=mx(a[0],b[0],k),Y_=mx(a[1],b[1],k),pr=u>.16&&u<.80;TIP.p=pr?[X,Y_]:null;x.globalAlpha=o;x.save();x.translate(X,Y_);x.scale(pr?.92:1.06,pr?.92:1.06);finger(x);x.restore();x.globalAlpha=1}
+function finger(x){x.beginPath();x.arc(0,0,17,0,TAU);x.fillStyle='#ffffff38';x.fill();x.lineWidth=2.5;x.strokeStyle='#ffffffe6';x.stroke();x.beginPath();x.arc(0,0,4.5,0,TAU);x.fillStyle='#fff';x.fill()}
+/* ---- a leaf of the calendar: the date, and pencil strokes, five to a character */
+const NS='http://www.w3.org/2000/svg',S=(t,o)=>{const e=document.createElementNS(NS,t);for(const k in o)e.setAttribute(k,o[k]);return e};
+const today=()=>{const d=new Date();return[d.getFullYear(),d.getMonth()+1,d.getDate()]},dayOf=i=>i===1&&sv.lang==='id'?[1999,12,22]:DAYS[i]||today();
+const HX_=()=>sv.lang==='zh-TW'||sv.lang==='ja';
+const wk=(d,l)=>{try{return new Intl.DateTimeFormat(l==='zh-TW'?'zh-Hant-TW':l,{weekday:'long'}).format(d)}catch(e){return''}},mon=(d,l)=>{if(HX_())return(d.getMonth()+1)+'月';try{return new Intl.DateTimeFormat(l,{month:'long'}).format(d)}catch(e){return String(d.getMonth()+1)}};
+// 正: the order everybody writes it in. Elsewhere four sticks and a bar
+const ZH=[[[2,3],[18,2.4]],[[10,3],[10.4,20]],[[10.4,11],[17,10.6]],[[4.5,10],[4.8,20]],[[1,20.4],[19.5,20]]],BA=[[[3,2],[2.4,20]],[[7.6,2.4],[7.2,20.4]],[[12.2,1.8],[11.8,20]],[[16.8,2.4],[16.2,20.2]],[[.5,16.5],[19.5,5.5]]];
+function leaf(i){const d=dayOf(i),D_=new Date(d[0],d[1]-1,d[2]),red=D_.getDay()===0||i===5||i===6||i===1&&sv.lang!=='id',c=red?'#c9302c':D_.getDay()===6?'#2f7d4f':'#26231f',h=TX_[sv.lang].hol[i]||'',s=$('leaf');s.replaceChildren();s.dataset.i=i;s.append(S('path',{d:'M3 6 Q22 3.4 41 6.2 T79 5.4 T117 6 L118.6 150 Q60 152.4 1.6 150 Z',fill:'#f6f1e3'}),S('path',{d:'M3 6 Q22 3.4 41 6.2 T79 5.4 T117 6 L117.1 12 L2.9 12 Z',fill:'#e3dcc8'}));
+ for(const x of[24,60,96])s.append(S('circle',{cx:x,cy:9.2,r:1.5,fill:'#8b826c'}));const T=(x,y,z,t,o={})=>{const e=S('text',{x,y,'font-size':z,fill:c,'text-anchor':'middle',...o});e.textContent=t;s.append(e);return e};
+ T(9,29,14,d[0],{'text-anchor':'start'});T(111,29,14,mon(D_,sv.lang),{'text-anchor':'end'});T(60,81,58,d[2],{'letter-spacing':-2});T(60,98,h&&h.length>9?10:12.5,h?(HX_()?wk(D_,sv.lang)+'　'+h:h):wk(D_,sv.lang));s.append(S('path',{d:'M8 104 H112',stroke:c,'stroke-width':.8,opacity:.5}));s.append(S('g',{id:'hairs'}),S('g',{id:'tally',fill:'none',stroke:'#4a4a52','stroke-width':1.9,'stroke-linecap':'round'}))}
+function mark(n){const k=n-1,g=Math.floor(k/5),m=k%5,t=$('tally');if(!t)return;const per=5,col=g%per,row=Math.floor(g/per),z=row>1?0:1;if(row>1){return}const q=(HX_()?ZH:BA)[m],r=hash(n*3.1),x=9+col*21,y=108+row*21,sc=.86,p=q.map(([a,b],j)=>[x+(a+(hash(n*7+j)-.5)*1.1)*sc,y+(b+(hash(n*5+j)-.5)*1.1)*sc]),mxx=(p[0][0]+p[1][0])/2+(r-.5)*1.3,myy=(p[0][1]+p[1][1])/2+(r-.5)*1.1,e=S('path',{d:`M${p[0][0].toFixed(1)} ${p[0][1].toFixed(1)}Q${mxx.toFixed(1)} ${myy.toFixed(1)} ${p[1][0].toFixed(1)} ${p[1][1].toFixed(1)}`,pathLength:1,class:'pn'});t.append(e);snd(one('pen',6),rr(.92,1.1),.9)}
+const unmark=()=>{const t=$('tally');if(t&&t.lastChild)t.lastChild.remove()};
+const leafPt=(x,y)=>{const s=$('leaf'),m=s.getScreenCTM();return m?[m.a*x+m.c*y+m.e,m.b*x+m.d*y+m.f]:[0,0]};
+/* hairs in the air: from the hand to the paper, where they stay */
+function flying(x,dt){for(let i=0;i<FLY.length;i++){const f=FLY[i];f.t+=dt/.62;const u=smooth(cl(f.t,0,1)),n=f.from.length,h=hash(f.n*3.7+ch),bx=18+hash(f.n*9.1+ch)*62,by=40+hash(f.n*5.3)*74,a0=(h-.5)*1.3,cu=(hash(f.n*2.2+3)-.5)*3.2;let q=[bx,by],an=a0;const st_=[];for(let j=0;j<n;j++){st_.push([...q]);an+=cu/n;q=[q[0]+Math.cos(an)*3.7,q[1]+Math.sin(an)*3.7]}
+  for(const[a,lo,hi]of[[0,9,111],[1,18,145]]){let m=1e9,M=-1e9;for(const q of st_){m=Math.min(m,q[a]);M=Math.max(M,q[a])}const d=m<lo?lo-m:M>hi?hi-M:0;for(const q of st_)q[a]+=d}
+  const P=f.from.map((p,j)=>{const e=leafPt(st_[j][0],st_[j][1]),w=cl(u*1.35-.35*(j/n),0,1),l=Math.sin(Math.PI*w)*-70;return[mx(p[0],e[0],w),mx(p[1],e[1],w)+l]});strandPath(x,P,f.c.black,1.9,1,f.c.dye);
+  if(f.t>=1){FLY.splice(i--,1);const g=$('hairs');if(g){const d='M'+st_.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join('L');g.append(S('path',{d,fill:'none',stroke:'#0003','stroke-width':1.3,transform:'translate(.8 1)','stroke-linecap':'round'}),S('path',{d,fill:'none',stroke:f.c.black?'#1c1714':f.c.dye?'#7a4526':'#c4c0b7','stroke-width':1.1,'stroke-linecap':'round'}),...(f.c.dye?[S('path',{d:d.split('L').slice(0,6).join('L'),fill:'none',stroke:'#cfccc4','stroke-width':1.2,'stroke-linecap':'round'})]:[]));while(g.childNodes.length>90)g.firstChild.remove()}
+   if(f.c.black){if(f.c.back)unmark();snd('flip',1,.6)}else if(f.n){if(ch===8&&f.n>50&&f.n%50===1){leaf(8);snd(one('tear',2),1,.7)}mark(ch===8?(f.n-1)%50+1:f.n);snd(one('coin',4),rr(.97,1.04),.62,.07)}}}}
+const rgb_=(r,g,b,m=1)=>`rgb(${r*mx(1,HL[0],.8)*m|0} ${g*mx(1,HL[1],.8)*m|0} ${b*mx(1,HL[2],.8)*m|0})`;
+function strandPath(x,P,blk,w,room=0,dye=0){x.lineCap=x.lineJoin='round';let N=P.length;const go=(ox,oy)=>{x.beginPath();x.moveTo(P[0][0]+ox,P[0][1]+oy);for(let i=1;i<N-1;i++)x.quadraticCurveTo(P[i][0]+ox,P[i][1]+oy,(P[i][0]+P[i+1][0])/2+ox,(P[i][1]+P[i+1][1])/2+oy);x.lineTo(P[N-1][0]+ox,P[N-1][1]+oy)};x.strokeStyle='#0000006b';x.lineWidth=w+1.3;go(1.5,2.4);x.stroke();const two=(a,b)=>{x.strokeStyle=a;x.lineWidth=w;go(0,0);x.stroke();x.strokeStyle=b;x.lineWidth=w*.42;go(-.35,-.35);x.stroke()};if(blk)two('#2a201b','#6f5a4c');else{if(dye){two('#6e3a1e','#b87246');N=Math.max(3,Math.round(P.length*.30))}if(room)two(rgb_(206,204,198),rgb_(246,244,238));else two('#dcdad4','#ffffff')}
+ // the bulb
+ x.beginPath();x.arc(P[0][0],P[0][1],w>3?w*.62:w*.95,0,TAU);x.fillStyle=blk?'#3a2c25':'#f4ead8';x.fill()}
+/* ---- everything that moves above the hair */
+function over(dt,T){const x=fc;x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,innerWidth,innerHeight);if(st==='title')titleHair(x,dt,T);if(DOT){DOT.t+=dt;const[a,b]=toS(DOT.x,DOT.y),k=DOT.t/1.4;if(k<1){x.globalAlpha=(1-k)*.75;x.fillStyle='#d65a4a';x.beginPath();x.arc(a,b,2.6+k*2,0,TAU);x.fill();x.globalAlpha=(1-k)*.3;x.beginPath();x.arc(a,b,7+k*12,0,TAU);x.fill();x.globalAlpha=1}else DOT=null}
+ if(PIN){const c=PIN.c,P=c.P.map(p=>toS(p.x,p.y));if(!c.free&&PIN.ex>0){const[a,b]=P[0];x.globalAlpha=PIN.ex*.55;const g=x.createRadialGradient(a,b,0,a,b,16);g.addColorStop(0,'#ffd9c4');g.addColorStop(1,'#ffd9c400');x.fillStyle=g;x.fillRect(a-16,b-16,32,32);x.globalAlpha=1}strandPath(x,P,c.black,Math.max(1.5,c.w*V.k*1.0),1,c.dye);const f=P[c.k];x.save();x.translate(f[0],f[1]);x.scale(.62,.62);finger(x);x.restore()}
+ if(comb()&&PT&&!locked)combShape(x,PT.sx,PT.sy);flying(x,dt);ghost(x,dt)}
+/* a wooden comb, seen from above */
+let cA=0;function combShape(x,sx,sy){x.save();x.translate(sx,sy-8);x.rotate(-.05);const w=Math.min(150,innerWidth*.36);x.shadowColor='#0007';x.shadowBlur=12;x.shadowOffsetY=6;const g=x.createLinearGradient(0,-26,0,14);g.addColorStop(0,'#c98a4c');g.addColorStop(.5,'#a9692f');g.addColorStop(1,'#83491f');x.fillStyle=g;x.beginPath();x.moveTo(-w/2,-6);x.quadraticCurveTo(-w/2,-30,-w/2+24,-31);x.quadraticCurveTo(0,-38,w/2-24,-31);x.quadraticCurveTo(w/2,-30,w/2,-6);x.lineTo(w/2,2);x.lineTo(-w/2,2);x.fill();x.shadowColor='transparent';for(let i=0;i<19;i++){const a=-w/2+4+i*(w-8)/18.5;x.beginPath();x.moveTo(a,0);x.lineTo(a+3.4,0);x.lineTo(a+2.3,24);x.lineTo(a+1.1,24);x.fill()}x.strokeStyle='#f0c48a66';x.lineWidth=1.4;x.beginPath();x.moveTo(-w/2+10,-27);x.quadraticCurveTo(0,-35,w/2-10,-27);x.stroke();x.restore()}
+/* ---- the first screen: the two strokes of 一 are hairs, and one of them comes out */
+let TI=null;function titleBox(){const t=TX_[sv.lang].tl,h=$('ttl');h.replaceChildren(...t.map(l=>{const d=el('div',{});if(l[0]){d.append(el('i',{textContent:l[0]}),l[1])}else d.append(l[2]?el('u',{textContent:l[1]}):l[1]);return d}));h.lang=sv.lang;h.className='on '+(t[0][0]?'cj':'la');TI={on:0,out:0,c:null,ex:0,P:[]};placeTitle()}
+function placeTitle(){if(!TI)return;const h=$('ttl'),g=h.querySelectorAll('i'),R=e=>e.getBoundingClientRect();if(g.length){const a=R(g[0]),b=R(g[1]),z=a.width;TI.x0=a.left+z*.06;TI.x1=a.right-z*.02;TI.y=a.top+a.height*.52;TI.b=[b.left+z*.06,b.right-z*.02,b.top+b.height*.52,g[1].textContent==='十'?z*.44:0];TI.w=Math.max(3,z*.062)}else{const u=R(h.querySelector('u'));TI.x0=u.left;TI.x1=u.right;TI.y=u.bottom+u.height*.02;TI.b=null;TI.w=Math.max(2.6,u.height*.045)}}
+const bar=(x0,x1,y,T,s=0)=>{const P=[];for(let i=0;i<=14;i++){const t=i/14;P.push([mx(x0,x1,t),y+Math.sin(t*3.4+s)*(x1-x0)*.030-Math.sin(t*Math.PI)*(x1-x0)*.025+(RM?0:Math.sin(T*1.1+t*3+s)*.7)])}return P};
+function titleHair(x,dt,T){if(!TI)return;if(TI.b){strandPath(x,bar(TI.b[0],TI.b[1],TI.b[2],T,1.7),0,TI.w);if(TI.b[3]){const c=(TI.b[0]+TI.b[1])/2,h=TI.b[3];strandPath(x,bar(TI.b[2]-h,TI.b[2]+h,0,T,.6).map(p=>[c+p[1],p[0]]),0,TI.w)}}if(TI.out)return;
+ if(!TI.on){const q=TIP&&!PT&&TIP.p;if(q){// the hair answers the hand that shows how
+   const d=hyp(q[0]-TI.x0,q[1]-TI.y),A=(TI.x1-TI.x0)*.84,P=[];for(let i=0;i<=8;i++){const t=i/8;P.push([mx(TI.x0,q[0],t),mx(TI.y,q[1],t)-Math.sin(Math.PI*t)*Math.max(0,A-d)*.4])}const e=(TI.x1-TI.x0)*.17;for(let i=1;i<=4;i++)P.push([q[0]+e*i/4*.9,q[1]+e*i/4*.35+i*i*.7]);strandPath(x,P,0,TI.w)}else strandPath(x,bar(TI.x0,TI.x1,TI.y,T),0,TI.w);return}
+ // held: the left end is still in the scalp
+ const a=[TI.x0,TI.y],arm=(TI.x1-TI.x0)*TI.gt,dx=PT.sx-a[0],dy=PT.sy-a[1],d=hyp(dx,dy)||1,ex=d-arm,g=ex>0?arm+13*(1-Math.exp(-ex/24)):d,f=[a[0]+dx/d*g,a[1]+dy/d*g];TI.ex=cl(ex/44,0,1);const sag=Math.max(0,arm-d)*.5,P=[];for(let i=0;i<=8;i++){const t=i/8;P.push([mx(a[0],f[0],t),mx(a[1],f[1],t)+Math.sin(Math.PI*t)*sag])}const L=(TI.x1-TI.x0)*(1-TI.gt);for(let i=1;i<=5;i++)P.push([f[0]+dx/d*L*i/5*.8,f[1]+dy/d*L*i/5*.8+i*i*1.2]);
+ const n=Math.floor(ex/14);if(n>(TI.n||0)&&ex>0){TI.n=n;snd(one('tug',3),1+n*.12,.6);vib(5)}if(ex<=0)TI.n=0;strandPath(x,P,0,TI.w*(1-.25*TI.ex));x.save();x.translate(f[0],f[1]);x.scale(.62,.62);finger(x);x.restore();if(ex>44){TI.out=1;TI.on=0;snd('pop2',1,1);vib(18);shake=[dx/d*5,dy/d*5];const c={black:false,w:2.1,free:1};FLY.push({c,t:0,from:P,n:0,k:0,title:1});PT=null;begin()}}
+function titleGrab(sx,sy){if(!TI||TI.out||starting)return false;const m=TOUCH?34:22;if(sx<TI.x0-m||sx>TI.x1+m||Math.abs(sy-TI.y)>m)return false;TI.on=1;TI.gt=cl((sx-TI.x0)/(TI.x1-TI.x0),.35,.92);TI.n=0;tipOff();snd(one('tug',3),1,.8);return true}
+const titleLet=()=>{TI.on=0;if(!TI.out)tip('pull',tr_('pull'))};
+/* ---- 2020: a call. The glass is all there is to touch */
+let callN=0,smT=0;function smudge(sx,sy){const g=$('call');if(g.hidden)return;const s=el('i',{style:`left:${sx}px;top:${sy}px;transform:rotate(${rr(-40,40)}deg) scale(${rr(.85,1.2)})`});g.append(s);if(g.querySelectorAll('i').length>26)g.querySelector('i').remove();if(GT-smT>.22){smT=GT;snd(one('glass',3),rr(.9,1.15),.7)}vib(3);act=1}
+function callOn(v){const g=$('call');g.hidden=!v;document.body.classList.toggle('phone',v);if(v){callN=GT;g.querySelectorAll('i').forEach(e=>e.remove());$('cn').textContent=TX_[sv.lang].mom;const c=$('self'),x=c.getContext('2d');c.width=180;c.height=240;x.fillStyle=GR(x,0,0,180,240,['#51606e','#2f3943']);x.fillRect(0,0,180,240);RR(x,112,14,46,70,4,'#dfe8ee');x.fillStyle='#20262c';x.beginPath();x.ellipse(90,118,40,50,0,0,TAU);x.fill();x.beginPath();x.ellipse(90,262,84,80,0,0,TAU);x.fill()}}
+/* ---- pages over everything */
+const closeLay=()=>{$('lay').hidden=true;$('lay').replaceChildren()};
+function menu(){const l=$('lay'),g=el('div',{className:'ls'});for(const k of LG)g.append(el('button',{textContent:TX_[k].label,lang:k,onclick:()=>{snd('ui');setLang(k);closeLay()},...(k===sv.lang?{'aria-current':'true'}:{})}));l.replaceChildren(el('div',{className:'card'},g,...(PF.home?[el('a',{className:'bt b2',href:PF.home,textContent:tr_('games')})]:[]),B(tr_('close'),closeLay,'b2')));l.hidden=false}
+function setLang(k){sv.lang=k;save();langDom();fontsFor(k).then(()=>{if(st==='title')toTitle()})}
+const langDom=()=>{document.documentElement.lang=sv.lang;document.title=tr_('name');$('h1').textContent=tr_('name');$('b_lg').setAttribute('aria-label',tr_('lang'));$('b_sn').setAttribute('aria-label',tr_('sound'));$('b_sn').innerHTML=icon(sv.mute?'mute':'sound');$('b_lg').innerHTML=icon('lang');$('b_ok').textContent=tr_('done')};
+const toast=s=>{const t=$('toast');t.textContent=s;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,2600)};
+const LINK=()=>PF.url||(/^https?:/.test(location.protocol)&&!PF.strict?location.href.split(/[?#]/)[0].replace(/index\.html$/,''):'');
+const facts=()=>{const y=new Date().getFullYear()-1996,n=Math.max(1,sv.n),t=Math.ceil((100000-n)/(n/6));return{y,n,m:TX_[sv.lang].mo(n),t:String(t).replace(/\B(?=(\d{3})+$)/g,sv.lang==='es'||sv.lang==='pt'||sv.lang==='id'?'.':',')}};
+async function sendMom(){const t=fill(tr_('sh'),facts())+(LINK()?'\n'+LINK():'');PF.ev('share',0);if(navigator.share&&TOUCH)try{await navigator.share({text:t});return}catch(e){if(e&&e.name==='AbortError')return}try{await navigator.clipboard.writeText(t);toast(tr_('copied'))}catch(e){const l=$('lay');l.replaceChildren(el('div',{className:'card'},el('textarea',{value:t,readOnly:true,rows:5}),B(tr_('close'),closeLay,'b2')));l.hidden=false;const i=l.querySelector('textarea');i.focus();i.select()}}
+/* a picture to keep: her hair now, and the calendar with every stroke */
+async function picture(){PF.ev('share',1);const c=mk(1080,1350),x=c.getContext('2d'),keep=[cv.width,cv.height],z=[zoom_,zx_,zy_],dm=dim;cv.width=1080;cv.height=1350;zoom_=1;zx_=zy_=0;{const s=1080/760;V={s,x:620,y:90,vw:760,vh:1350/s,k:1}}dim=.92;shake=[0,0];draw(GT);x.drawImage(cv,0,0);dim=dm;cv.width=keep[0];cv.height=keep[1];[zoom_,zx_,zy_]=z;view();act=1;
+ const g=x.createLinearGradient(0,560,0,1350);g.addColorStop(0,'#1a130f00');g.addColorStop(.45,'#1a130fc9');g.addColorStop(1,'#1a130ff2');x.fillStyle=g;x.fillRect(0,560,1080,790);const F=fam(),f=facts(),L=TX_[sv.lang].im.map(s=>fill(s,f));x.fillStyle='#fff8ea';x.textAlign='center';let yy=HX_()?868:842;const put=(t,z,w=930)=>{x.font=`700 ${z}px ${F}`;const R=wrap(x,t,w);for(const r of R){x.fillText(r,540,yy);yy+=z*1.38}yy+=z*.30};put(L[0],HX_()?56:50);put(L[1],HX_()?46:42);yy+=22;x.fillStyle='#ffd98a';put(TX_[sv.lang].f[3],62);yy-=16;put(TX_[sv.lang].f[4],62);x.fillStyle='#fff8eacc';x.font=`700 34px ${F}`;x.fillText(tr_('name')+(LINK()?'　'+LINK().replace(/^https?:\/\/|\/$/g,''):''),540,1300);
+ const b=await new Promise(r=>c.toBlob(r,'image/jpeg',.92)),file=new File([b],'nickel.jpg',{type:'image/jpeg'});if(TOUCH&&navigator.canShare&&navigator.canShare({files:[file]}))try{await navigator.share({files:[file]});return}catch(e){if(e&&e.name==='AbortError')return}const u=URL.createObjectURL(b);if(TOUCH||PF.strict){const l=$('lay');l.replaceChildren(el('div',{className:'card'},el('img',{src:u,alt:''}),el('p',{textContent:tr_('saved')}),B(tr_('close'),closeLay,'b2')));l.hidden=false}else{const a=el('a',{href:u,download:'a-nickel-a-hair.jpg'});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}}
+function wrap(x,t,w){const U=/[\u3000-\u9fff]/.test(t)?[...t]:t.split(/(?<= )/),R=[];let l='';for(const u of U){if(x.measureText(l+u).width>w&&l&&!/^[，。、！？」）]/.test(u)){R.push(l.trim());l=u}else l+=u}if(l)R.push(l.trim());return R}
+const fam=()=>sv.lang==='ja'?'HandJ,Hand,serif':'Hand,HandJ,serif';
+
+/* ---------- how the thirty years go by ---------- */
+let starting=false,skipT=0;
+const T_=()=>TX_[sv.lang].c[ch],hide=(id,v)=>$(id).toggleAttribute('hidden',v),shown=id=>!$(id).hasAttribute('hidden');
+function toTitle(){TK++;st='title';document.body.classList.add('ti');document.body.classList.remove('now');starting=false;hushSay();cap('');tipOff();callOn(false);PIN=PT=null;FLY=[];locked=true;hide('leaf',true);hide('b_ok',true);tools(false);hide('end',true);hide('b_lg',false);hide('b_sn',false);document.body.classList.remove('fin');music(0);const go=()=>{dim=.15;dimT=1;titleBox();amb(0);const c=$('cont');c.replaceChildren();if(sv.ch>1&&sv.ch<8){const y=dayOf(sv.ch)[0];c.append(el('button',{textContent:tr_('from',{y}),onclick:()=>{wake();snd('ui');from_(sv.ch)}}))}else if(sv.runs)c.append(el('button',{textContent:TX_[sv.lang].st.b,onclick:()=>{wake();snd('ui');from_(8)}}));later(1.1,()=>{if(st==='title'&&!TI.on&&!TI.out)tip('pull',tr_('pull'))})};if(ch!==0||!bgc)scene(0).then(ok=>{if(ok)go()});else{for(const s of WS)if(!s.on||s.off){s.on=1;s.off=0;setLen(s,s[2])}G.fill(0);relax(0);go()}}
+/* the hair in the title has come out: that was the first screen, and already the game */
+async function begin(){if(starting)return;starting=true;TK++;hushSay();sv.n=0;sv.ch=0;$('cont').replaceChildren();leaf(0);$('leaf').classList.remove('in');hide('leaf',false);void $('leaf').getBoundingClientRect();$('leaf').classList.add('in');$('ttl').className=$('ttl').className.replace('on','');PF.ev('start');await wait(.75);chapter(0)}
+function from_(i){if(starting)return;starting=true;TK++;hushSay();tipOff();$('cont').replaceChildren();$('ttl').className='';turn(i)}
+/* the light goes down, the leaf is torn off, and it is some years later */
+async function turn(i,line){const k0=TK;document.body.classList.remove('now');dimT=.0;if(line){dimT=.22;cap(line,1);await wait(Math.max(2.6,lineTime('m'+line)+1.0));cap('');dimT=0}await wait(.55);if(shown('leaf')){$('leaf').classList.add('off');snd(one('tear',2),1,.9)}amb(-1);callOn(false);const t0=GT;const ok=await scene(i);if(!ok||k0!==TK)return;await wait(Math.max(0,.6-(GT-t0)));if(PF.ad&&i===4&&!adDone){adDone=1;hush();try{await PF.ad()}catch(e){}mute();if(k0!==TK)return}
+ if(i!==6){leaf(i);const l=$('leaf');l.classList.remove('off','in');hide('leaf',false);void l.getBoundingClientRect();l.classList.add('in');snd('flip',1,.8)}else hide('leaf',true);dimT=1;chapter(i)}
+let adDone=0;
+async function chapter(i){st='play';document.body.classList.remove('ti');document.body.classList.toggle('now',i===7);starting=false;ch=i;got=0;black=0;wakeN=0;locked=true;opened_=0;idleT=0;skipT=0;onCount=null;tools(false);if(i<8){sv.ch=i;save()}const C=TX_[sv.lang].c[i];hide('b_ok',true);hide('b_lg',true);hide('b_sn',false);PF.ev('level_start',i+1);amb(i);const t0=GT;
+ if(i===8)return sit();
+ if(i===6){callOn(true);snd('call',1,.9);cap(C.cap);await wait(1.6);locked=false;for(let k=0;k<C.s.length;k++){await speak(C.s[k]);if(k===2){zoomTo(2.5,120,-120,1.6)}await wait(.25)}await wait(.5);snd('hang');$('cn').textContent=TX_[sv.lang].mom+' 0:'+String(Math.floor(GT-callN)).padStart(2,'0');await wait(1.1);locked=true;PF.ev('level_complete',i+1,{hairs:0});return turn(7,C.o)}
+ cap(C.cap);await wait(i===0?1.0:1.5);
+ if(i===7)return last(C);
+ const G_=GOAL[i];let tipped=0;const said={};onCount=n=>{const p=C.p[n];if(p&&!said[n]&&sayQ.length<2){said[n]=1;for(const s of p)speak(s)}if(n===1&&TIP&&tipped)tipOff()};
+ locked=i===5;await Promise.all(C.s.map(s=>speak(s)));locked=false;tipped=1;
+ if(C.tip&&got<2)tip(i===1?'part':'pull',C.tip);if(i===5)clock(24);
+ const over_=()=>got>=G_||i===5&&TM<=0||skipT===2;await until(over_);locked=true;await until(()=>!PIN&&!FLY.length);tipOff();hide('b_ok',true);onCount=null;clockOff();PF.ev('level_complete',i+1,{hairs:got,black,secs:Math.round(GT-t0)});await wait(.35);if(i===5)hushSay();for(const s of C.e)await speak(fill(s,{n:got,m:TX_[sv.lang].mo(got)}));await until(()=>!saying&&!sayQ.length);await wait(.3);turn(i+1,C.o)}
+/* 2014: a train to catch. The clock on the wall is the timer */
+let TM=0,tmOn=0;function clock(s){TM=s;tmOn=s;hide('clk',false)}const clockOff=()=>{tmOn=0;hide('clk',true)};
+function tickClock(dt){if(!tmOn)return;const a=TM;TM=Math.max(0,TM-dt);if(Math.ceil(a)!==Math.ceil(TM)&&TM<6)snd('tug0',.8,1.4);const m=17*60+40-Math.ceil(TM/tmOn*22),h=Math.floor(m/60),k=m%60;const t=h+':'+String(k).padStart(2,'0');if($('clk').textContent!==t)$('clk').textContent=t}
+/* the last one: nothing left to pull */
+async function last(C){music(.55);for(const s of C.s)await speak(s);locked=false;tip('comb',C.tip);const p=[0,.30,.52,.72];for(let k=1;k<4;k++){await until(()=>neat>=p[k]);if(k===1)tipOff();for(const s of C.p[k])await speak(s)}await until(()=>neat>=.78&&!PT);locked=true;tipOff();sv.runs++;sv.best=Math.max(sv.best,sv.n);sv.ch=8;save();PF.ev('level_complete',8);PF.ev('happy');await wait(.9);ending()}
+async function ending(){st='end';music(.9);dimT=.26;document.body.classList.add('fin');$('leaf').classList.add('off');const e=$('end'),f=facts();e.replaceChildren();hide('end',false);const F=TX_[sv.lang].f;for(let k=0;k<5;k++){const p=el('p',{textContent:fill(F[k],f),className:k>2?'hm':''});e.append(p);if(k===4)snd('end',1,.9);await wait([2.3,2.3,3.6,1.5,1.6][k])}const r2=el('div',{className:'row'},B(tr_('save'),picture,'b3'),B(tr_('again'),again,'b3'));if(PF.home)r2.append(el('a',{className:'bt b3',href:PF.home,textContent:tr_('games')}));e.append(el('div',{className:'rows'},el('div',{className:'row'},B(tr_('send'),sendMom),B(TX_[sv.lang].st.b,stay,'b2')),r2));save()}
+/* afterwards there is no hurry: sit down, pull or comb, and she talks. Every now and then, and never the same thing twice in a row */
+function tools(v){const t=$('tools');hide('tools',!v);if(!v)return;t.replaceChildren(...['hair','comb'].map((k,i)=>{const b=el('button',{onclick:()=>{wake();snd('ui');tool=i;PT=null;tools(true)}});b.setAttribute('aria-pressed',tool===i);b.setAttribute('aria-label',tr_(k));b.innerHTML=icon(k);return b}))}
+async function sit(){const S=TX_[sv.lang].st,d=new Date(),h=d.getHours(),off=d.getDay()%6===0,t0=GT;tool=0;tools(true);$('b_ok').textContent=S.go;hide('b_ok',false);locked=false;music(.34);await wait(1.8);for(const s of h<5||h>22?S.late:h<8?S.early:off&&h<18?S.rest:h>16&&!off?S.work:S.d[0])await speak(s);if(got<2&&!sv.s)tip('pull',tr_('pull'));
+ onCount=n=>{if(TIP)tipOff();const s=S.k[n];if(s)speak(s)};const L=S.d.map((_,i)=>i);for(let i=L.length;i>1;){const j=Math.random()*i--|0;[L[i],L[j]]=[L[j],L[i]]}
+ for(let k=0,me=0;;){const a=GT+5.5+Math.random()*4;await until(()=>GT>a&&!saying&&!sayQ.length);let D;if(!me&&GT-t0>95){me=1;D=S.me}else D=S.d[L[k++%L.length]];for(const s of D)await speak(s)}}
+async function leave(){TK++;locked=true;PT=null;hushSay();tipOff();tools(false);hide('b_ok',true);onCount=null;PF.ev('level_complete',9,{hairs:got});dimT=.8;for(const s of TX_[sv.lang].st.bye)await speak(s,2.2);await wait(.5);dimT=0;$('leaf').classList.add('off');await wait(.8);toTitle()}
+async function stay(){if(starting)return;starting=true;TK++;if(PF.ad){hush();try{await PF.ad()}catch(e){}mute()}hide('end',true);document.body.classList.remove('fin');music(0);turn(8)}
+async function again(){if(PF.ad){hush();try{await PF.ad()}catch(e){}mute()}sv.ch=0;sv.n=0;adDone=0;save();toTitle()}
+let ZT=null;function zoomTo(z,a,b,d){ZT={t:0,d,f:[zoom_,zx_,zy_],g:[z,a,b]}}
+/* ---- fingers and keys */
+for(const e_ of[cv,$('call')]){e_.addEventListener('pointerdown',e=>{if(e.button>0||e.target.closest('button'))return;e.preventDefault();try{e_.setPointerCapture(e.pointerId)}catch(_){}down(e.pointerId,e.clientX,e.clientY)});e_.addEventListener('pointermove',e=>{const L=e.getCoalescedEvents?e.getCoalescedEvents():[e];for(const q of L.length>1&&!PIN&&!(TI&&TI.on)?[L[L.length>>1],e]:[e])move(e.pointerId,q.clientX,q.clientY);if(!PT&&e.pointerType==='mouse')hoverC(e.clientX,e.clientY)});for(const n of['pointerup','pointercancel','lostpointercapture'])e_.addEventListener(n,e=>up(e.pointerId));e_.addEventListener('contextmenu',e=>e.preventDefault())}
+let hvT=0;function hoverC(sx,sy){if(GT-hvT<.05)return;hvT=GT;let c='grab';if(st==='title'&&TI&&!TI.out&&sx>TI.x0-20&&sx<TI.x1+20&&Math.abs(sy-TI.y)<22)c='pointer';else if(st==='play'&&!locked&&ch<6){const[x,y]=toW(sx,sy);if(whiteAt(x,y,14/V.k))c='pointer'}cv.style.cursor=c}
+/* without a pointer: the space bar takes hold of the next white hair and pulls */
+let AU=null;function auto(){if(st==='title'){if(TI&&!TI.out)begin();return}if(st!=='play'||locked||PIN||AU||ch===6)return;if(comb()){AU={t:0,k:'comb',x:rr(760,1240)};return}const L=WS.filter(s=>s.on&&s[1]<900&&Math.abs(s[0]-1000)<260);if(!L.length)return;L.sort((a,b)=>b[3]-a[3]);const s=L[L.length>40?Math.random()*20|0:0],p=curveAt(s,s[9]===2?.12:.5,H.curl,GT,[0,0,0]);pinch([s,s[9]===2?.12:.5],p[0],p[1]);const d=hyp(p[0]-s[0],p[1]-s[1])||1;AU={t:0,k:'pull',a:[p[0],p[1]],b:[p[0]+(p[0]-s[0])/d*190,p[1]+(p[1]-s[1])/d*190]};PT={id:'k',x:p[0],y:p[1],sx:0,sy:0,go:0,v:0,t:GT}}
+function tickAuto(dt){if(!AU)return;AU.t+=dt;if(AU.k==='pull'){const u=cl(AU.t/(ch===3?1.6:.7),0,1),x=mx(AU.a[0],AU.b[0],u),y=mx(AU.a[1],AU.b[1],u);if(PT&&PT.id==='k'){PT.x=x;PT.y=y;[PT.sx,PT.sy]=toS(x,y);PT.v=ch===3?100:400}if(!PIN||u>=1){if(PT&&PT.id==='k')PT=null;if(PIN&&!PIN.c.free){setLen(PIN.c.s,PIN.c.s[2]);PIN.c.s.off=0;PIN=null}AU=null}}else{const u=AU.t/.9,y=mx(230,1060,u),y0=mx(230,1060,Math.max(0,u-dt/.9));PT=PT||{id:'k',go:0,v:500};PT.x=AU.x;PT.y=y;[PT.sx,PT.sy]=toS(AU.x,y);combing(AU.x,y0,AU.x,y,y-y0,500);act=2;if(u>=1){PT=null;AU=null}}}
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('lay').hidden){closeLay();return}if(e.repeat||e.target.closest&&e.target.closest('button,a,textarea'))return;if(e.key===' '||e.key==='Enter'){e.preventDefault();wake();auto()}});
+/* somebody is stuck: first she says something, then the fan blows the hair aside, and at last there is a way out */
+function helper(dt){if(st!=='play'||locked||ch>5||PIN)return;idleT+=dt;skipT=skipT===2?2:0;const a=idleT-dt;if(a<9&&idleT>=9&&!saying&&ch!==3)speak('m'+TX_[sv.lang].idle[Math.random()*2|0]);if(idleT>7&&ch<4&&idleT%4<1.1){const s=WS.find(s=>s.on&&s[9]===1);if(s){const p=curveAt(s,.45,H.curl,GT,[0,0,0]);push(p[0]-30,p[1]-24,p[0]+34,p[1]+26,190,.35);act=2}}if(idleT>16&&shown('b_ok')===false){$('b_ok').textContent=tr_('done');hide('b_ok',false)}}
+/* ---- time */
+function frame(t){requestAnimationFrame(frame);const ms=t-pt;if(!(ms>0))return;pt=t;if(paused||document.hidden||LOST||!H)return;const dt=Math.min(.05,ms/1000);if(PF.frame&&ms<1000)PF.frame(ms);GT+=dt;tickQ();tickSay(dt);tickClock(dt);tickAuto(dt);helper(dt);
+ if(ZT){ZT.t+=dt;const u=smooth(ZT.t/ZT.d);[zoom_,zx_,zy_]=ZT.f.map((v,i)=>mx(v,ZT.g[i],u));view();if(ZT.t>=ZT.d)ZT=null;act=2}
+ if(dim!==dimT){dim+=cl(dimT-dim,-dt*1.9,dt*1.9);act=2}shake[0]*=Math.exp(-dt*13);shake[1]*=Math.exp(-dt*13);holding();if(PIN)pull(dt);if(ch===8){const k=Math.exp(-dt/46);for(let i=0;i<NT.length;i++)NT[i]*=k}
+ relax(dt);over(dt,GT);act-=dt;const live=PT||PIN||AU||act>0||H.tv&&st!=='end';skipF=!live&&!skipF;if(live||!skipF)draw(GT);
+ if(ms<200&&live){fsum+=ms;fn++;if(fn>=60){if(fsum/fn>27&&slowN<3&&!PIN){slowN++;dprK=[1,.78,.62,.5][slowN];size()}fsum=fn=0}}}
+let skipF=false;
+const hold_=p=>{paused=p;p?hush():mute()};document.addEventListener('visibilitychange',()=>{if(document.hidden){PT=null;hush()}else{pt=performance.now();mute();act=2}});PF.onPause=hold_;
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();LOST=1});cv.addEventListener('webglcontextrestored',()=>{LOST=0;try{glInit(cv);strip(H.seg||15);upInst();gl.bindTexture(gl.TEXTURE_2D,TXB);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,bgc);for(const s of WS)if(!s.on)setLen(s,0);size()}catch(e){}});
+addEventListener('resize',()=>{size();placeTitle()});
+const fontsFor=l=>Promise.race([Promise.all([document.fonts.load('700 40px '+(l==='ja'?'HandJ':'Hand'),JSON.stringify(TX_[l]).slice(0,900)),document.fonts.load('700 40px Hand','0123456789')]).catch(()=>{}),new Promise(r=>setTimeout(r,6000))]);
+function hit(k){if(!/github\.io$/.test(location.hostname))return;try{fetch('https://abacus.jasoncameron.dev/hit/swivelchairgames/nickel-'+k,{mode:'no-cors',keepalive:true}).catch(()=>{})}catch(e){}}
+{const e0=PF.ev;PF.ev=(n,l,o)=>{e0&&e0(n,l,o);if(n==='loaded')hit('open');else if(n==='start')hit('start');else if(n==='level_complete')hit('y'+l);else if(n==='share')hit('share'+l)}}
+async function boot(){if(PF.ready)try{await Promise.race([PF.ready,new Promise(r=>setTimeout(r,PF.wait))])}catch(e){}load();if(!TX_[sv.lang])sv.lang=guess(PF.langs());const q=new URLSearchParams(location.search).get('lang');if(q&&TX_[q])sv.lang=q;PF.load(30);await fontsFor(sv.lang);PF.load(60);langDom();$('b_lg').onclick=()=>{wake();snd('ui');menu()};$('b_sn').onclick=()=>{sv.mute=!sv.mute;save();wake();mute();langDom();snd('ui')};$('b_ok').onclick=()=>{wake();snd('ui');if(ch===8)leave();else{skipT=2;idleT=-99}};
+ try{if(!glInit(cv))throw Error('webgl2')}catch(e){console.warn(e);document.body.classList.remove('wait');$('load').remove();$('say').textContent={'zh-TW':'這台裝置的瀏覽器跑不動（需要 WebGL2）。',ja:'このブラウザでは動きません（WebGL2が必要です）。'}[sv.lang]||'This browser cannot run it (WebGL2 is needed).';$('say').className='on m';PF.load(100);PF.ev('loaded');return}
+ size();toTitle();await new Promise(r=>{const g=()=>bgc?r():setTimeout(g,30);g()});PF.load(100);document.body.classList.remove('wait');$('load').remove();placeTitle();pt=performance.now();requestAnimationFrame(frame);PF.ev('loaded');getSound();save()}
+boot();
+
+</script>
+</body>
+</html>
