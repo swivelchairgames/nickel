@@ -418,15 +418,15 @@ const cv=$('c'),fx=$('fx'),fc=fx.getContext('2d'),KEY='nickel9';let sv={v:1,lang
 const load=()=>{try{const s=JSON.parse(PF.get(KEY)||'null');if(s&&s.v)sv={...sv,...s}}catch(e){}},save=()=>{try{PF.set(KEY,JSON.stringify(sv))}catch(e){}};PF.late=o=>{if(!o||!o.v)return;sv.runs=Math.max(sv.runs,o.runs||0);sv.best=Math.max(sv.best,o.best||0);sv.s=Math.max(sv.s,o.s||0);if(ch<1&&(o.ch||0)>sv.ch){sv.ch=o.ch;sv.n=o.n||0}save()};
 /* what her hair was like in each year: length, thickness, how many, curl, colour, shine, light */
 const Y=[
- {len:720,w:2.1,n:15000,gray:0,curl:[4,.010,0,2],base:[.062,.047,.042],tip:[.090,.060,.048],root:[.055,.043,.038],gloss:.24,ring:1.5,lit:[1,.88,.72],tint:[1.02,1,.94],lamp:[.16,-.70,.62,1],tv:[.50,.72,1]},
- {len:560,w:2.1,n:15000,gray:0,curl:[6,.012,0,2],base:[.055,.042,.036],tip:[.085,.058,.045],root:[.05,.04,.034],gloss:.30,ring:1.2,lit:[1,.95,.88],tint:[1.04,1.02,1],lamp:[-.42,-.60,.66,1.05]},
- {len:560,w:2.2,n:11500,seg:32,gray:0,curl:[19,.047,.8,3],base:[.085,.048,.036],tip:[.125,.068,.046],root:[.07,.045,.035],gloss:.36,ring:.35,splay:4,keep:.34,skin:.78,lit:[1,.86,.86],tint:[1.03,.98,1.03],lamp:[.10,-.72,.62,1],tv:[.55,.62,1]},
- {len:520,w:2.1,n:14500,gray:0,curl:[8,.014,.1,2],base:[.062,.046,.038],tip:[.10,.064,.046],root:[.06,.045,.038],gloss:.40,ring:.8,lit:[1,.84,.62],tint:[1.05,1,.90],lamp:[-.55,-.45,.66,1.05]},
- {len:470,w:2.1,n:14000,gray:.030,gk:2,rootLen:.13,curl:[7,.014,.1,2],base:[.20,.098,.050],tip:[.25,.128,.066],root:[.085,.062,.050],gloss:.42,ring:.9,lit:[.94,1,.98],tint:[.99,1.01,1.0],lamp:[.05,-.72,.66,1]},
- {len:330,w:2.1,n:14000,gray:.14,curl:[7,.017,.1,2],base:[.080,.062,.052],tip:[.105,.078,.062],root:[.075,.06,.05],gloss:.30,ring:.35,lit:[1,.89,.74],tint:[1.05,1,.93],lamp:[.55,-.45,.66,1.05]},
- {len:300,w:2.1,n:12000,gray:.42,curl:[8,.018,.1,2],base:[.10,.08,.07],tip:[.12,.095,.08],root:[.09,.075,.065],gloss:.26,ring:.2,lit:[.88,.94,1],tint:[.98,1,1.04],lamp:[.10,-.60,.72,1],grain:.12},
- {len:270,w:2.0,n:13000,gray:.90,curl:[8,.020,.12,2],base:[.20,.185,.17],tip:[.24,.22,.20],root:[.18,.165,.15],gloss:.20,ring:.12,lit:[1,.97,.90],tint:[1.03,1.02,.98],lamp:[-.40,-.58,.68,.98],mess:44}];
-Y.push({...Y[7],n:12000,len:285,mess:30});
+ {len:720,w:2.37,n:11200,gray:0,curl:[4,.010,0,2],base:[.062,.047,.042],tip:[.090,.060,.048],root:[.055,.043,.038],gloss:.24,ring:1.5,lit:[1,.88,.72],tint:[1.02,1,.94],lamp:[.16,-.70,.62,1],tv:[.50,.72,1]},
+ {len:560,w:2.37,n:11200,gray:0,curl:[6,.012,0,2],base:[.055,.042,.036],tip:[.085,.058,.045],root:[.05,.04,.034],gloss:.30,ring:1.2,lit:[1,.95,.88],tint:[1.04,1.02,1],lamp:[-.42,-.60,.66,1.05]},
+ {len:560,w:2.49,n:8600,seg:32,gray:0,curl:[19,.047,.8,3],base:[.085,.048,.036],tip:[.125,.068,.046],root:[.07,.045,.035],gloss:.36,ring:.35,splay:4,keep:.34,skin:.78,lit:[1,.86,.86],tint:[1.03,.98,1.03],lamp:[.10,-.72,.62,1],tv:[.55,.62,1]},
+ {len:520,w:2.37,n:10800,gray:0,curl:[8,.014,.1,2],base:[.062,.046,.038],tip:[.10,.064,.046],root:[.06,.045,.038],gloss:.40,ring:.8,lit:[1,.84,.62],tint:[1.05,1,.90],lamp:[-.55,-.45,.66,1.05]},
+ {len:470,w:2.37,n:10400,gray:.030,gk:2,rootLen:.13,curl:[7,.014,.1,2],base:[.20,.098,.050],tip:[.25,.128,.066],root:[.085,.062,.050],gloss:.42,ring:.9,lit:[.94,1,.98],tint:[.99,1.01,1.0],lamp:[.05,-.72,.66,1]},
+ {len:330,w:2.22,n:11200,seg:13,gray:.14,curl:[7,.017,.1,2],base:[.080,.062,.052],tip:[.105,.078,.062],root:[.075,.06,.05],gloss:.30,ring:.35,lit:[1,.89,.74],tint:[1.05,1,.93],lamp:[.55,-.45,.66,1.05]},
+ {len:300,w:2.37,n:8900,seg:12,gray:.42,curl:[8,.018,.1,2],base:[.10,.08,.07],tip:[.12,.095,.08],root:[.09,.075,.065],gloss:.26,ring:.2,lit:[.88,.94,1],tint:[.98,1,1.04],lamp:[.10,-.60,.72,1],grain:.12},
+ {len:270,w:2.02,n:11800,seg:14,gray:.90,curl:[8,.020,.12,2],base:[.20,.185,.17],tip:[.24,.22,.20],root:[.18,.165,.15],gloss:.20,ring:.12,lit:[1,.97,.90],tint:[1.03,1.02,.98],lamp:[-.40,-.58,.68,.98],mess:44}];
+Y.push({...Y[7],n:11000,len:285,mess:30});
 const night_=()=>{const h=new Date().getHours();return h>=18||h<6},comb=()=>ch===7||ch===8&&tool===1;let tool=0;
 /* the white ones that count, in the years when they still could be counted: root x, y, how deep, how long */
 const WH_=[[[1058,352,-.4,470],[938,470,-.4,500],[1072,640,-.4,430]],
@@ -438,7 +438,7 @@ const wait=s=>{const k=TK,t=GT+s;return new Promise(r=>Q.push([t,k,r]))},Q=[],la
 function tickQ(){for(let i=0;i<Q.length;i++){const q=Q[i];if(q[1]!==TK){Q.splice(i--,1);continue}if(GT>=q[0]){Q.splice(i--,1);q[2]()}}}
 const until=f=>{const k=TK;return new Promise(r=>{const g=()=>{if(k!==TK)return;if(f())r();else Q.push([GT+.05,k,g])};g()})};
 /* ---- seeing */
-function size(){const d=Math.min(devicePixelRatio||1,2)*dprK*(ch===6?.34:1);cv.width=Math.round(innerWidth*d);cv.height=Math.round(innerHeight*d);D=Math.min(devicePixelRatio||1,2);fx.width=Math.round(innerWidth*D);fx.height=Math.round(innerHeight*D);view();act=2}
+function size(){const d0=Math.min(devicePixelRatio||1,2),d=d0*Math.min(1,Math.sqrt(1.5e6/(innerWidth*innerHeight*d0*d0)))*dprK*(ch===6?.34:1);cv.width=Math.round(innerWidth*d);cv.height=Math.round(innerHeight*d);D=Math.min(devicePixelRatio||1,2);fx.width=Math.round(innerWidth*D);fx.height=Math.round(innerHeight*D);view();act=2}
 function view(){const W=cv.width,Hh=cv.height,z=zoom_;let s=Math.max(Math.min(W/660,Hh/1000),W/WW,Hh/WH)*z;const vw=W/s,vh=Hh/s,ay=innerWidth>innerHeight?600:690;V={s,x:cl(1000+zx_-vw/2,0,WW-vw),y:cl(ay+zy_-vh/2,0,WH-vh),vw,vh};V.k=innerWidth/vw}
 let zoom_=1,zx_=0,zy_=0;
 const toW=(sx,sy)=>[V.x+sx/V.k,V.y+sy/V.k],toS=(x,y)=>[(x-V.x)*V.k,(y-V.y)*V.k];
@@ -532,7 +532,7 @@ function strandPath(x,P,blk,w,room=0,dye=0){x.lineCap=x.lineJoin='round';let N=P
  // the bulb
  x.beginPath();x.arc(P[0][0],P[0][1],w>3?w*.62:w*.95,0,TAU);x.fillStyle=blk?'#3a2c25':'#f4ead8';x.fill()}
 /* ---- everything that moves above the hair */
-function over(dt,T){const x=fc;x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,innerWidth,innerHeight);if(st==='title')titleHair(x,dt,T);if(DOT){DOT.t+=dt;const[a,b]=toS(DOT.x,DOT.y),k=DOT.t/1.4;if(k<1){x.globalAlpha=(1-k)*.75;x.fillStyle='#d65a4a';x.beginPath();x.arc(a,b,2.6+k*2,0,TAU);x.fill();x.globalAlpha=(1-k)*.3;x.beginPath();x.arc(a,b,7+k*12,0,TAU);x.fill();x.globalAlpha=1}else DOT=null}
+let fxOn=0;function over(dt,T){const x=fc,on=st==='title'||DOT||PIN||FLY.length||TIP||PT&&comb();if(!on&&!fxOn)return;fxOn=on?1:0;x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,innerWidth,innerHeight);if(st==='title')titleHair(x,dt,T);if(DOT){DOT.t+=dt;const[a,b]=toS(DOT.x,DOT.y),k=DOT.t/1.4;if(k<1){x.globalAlpha=(1-k)*.75;x.fillStyle='#d65a4a';x.beginPath();x.arc(a,b,2.6+k*2,0,TAU);x.fill();x.globalAlpha=(1-k)*.3;x.beginPath();x.arc(a,b,7+k*12,0,TAU);x.fill();x.globalAlpha=1}else DOT=null}
  if(PIN){const c=PIN.c,P=c.P.map(p=>toS(p.x,p.y));if(!c.free&&PIN.ex>0){const[a,b]=P[0];x.globalAlpha=PIN.ex*.55;const g=x.createRadialGradient(a,b,0,a,b,16);g.addColorStop(0,'#ffd9c4');g.addColorStop(1,'#ffd9c400');x.fillStyle=g;x.fillRect(a-16,b-16,32,32);x.globalAlpha=1}strandPath(x,P,c.black,Math.max(1.5,c.w*V.k*1.0),1,c.dye);const f=P[c.k];x.save();x.translate(f[0],f[1]);x.scale(.62,.62);finger(x);x.restore()}
  if(comb()&&PT&&!locked)combShape(x,PT.sx,PT.sy);flying(x,dt);ghost(x,dt)}
 /* a wooden comb, seen from above */
@@ -616,9 +616,9 @@ function helper(dt){if(st!=='play'||locked||ch>5||PIN)return;idleT+=dt;skipT=ski
 function frame(t){requestAnimationFrame(frame);const ms=t-pt;if(!(ms>0))return;pt=t;if(paused||document.hidden||LOST||!H)return;const dt=Math.min(.05,ms/1000);if(PF.frame&&ms<1000)PF.frame(ms);GT+=dt;tickQ();tickSay(dt);tickClock(dt);tickAuto(dt);helper(dt);
  if(ZT){ZT.t+=dt;const u=smooth(ZT.t/ZT.d);[zoom_,zx_,zy_]=ZT.f.map((v,i)=>mx(v,ZT.g[i],u));view();if(ZT.t>=ZT.d)ZT=null;act=2}
  if(dim!==dimT){dim+=cl(dimT-dim,-dt*1.9,dt*1.9);act=2}shake[0]*=Math.exp(-dt*13);shake[1]*=Math.exp(-dt*13);holding();if(PIN)pull(dt);if(ch===8){const k=Math.exp(-dt/46);for(let i=0;i<NT.length;i++)NT[i]*=k}
- relax(dt);over(dt,GT);act-=dt;const live=PT||PIN||AU||act>0||H.tv&&st!=='end';skipF=!live&&!skipF;if(live||!skipF)draw(GT);
+ relax(dt);over(dt,GT);act-=dt;const live=PT||PIN||AU||act>0||H.tv&&st!=='end';if(live||GT-drawn>.062){drawn=GT;draw(GT)}
  if(ms<200&&live){fsum+=ms;fn++;if(fn>=60){if(fsum/fn>27&&slowN<3&&!PIN){slowN++;dprK=[1,.78,.62,.5][slowN];size()}fsum=fn=0}}}
-let skipF=false;
+let skipF=false,drawn=-1;
 const hold_=p=>{paused=p;p?hush():mute()};document.addEventListener('visibilitychange',()=>{if(document.hidden){PT=null;hush()}else{pt=performance.now();mute();act=2}});PF.onPause=hold_;
 cv.addEventListener('webglcontextlost',e=>{e.preventDefault();LOST=1});cv.addEventListener('webglcontextrestored',()=>{LOST=0;try{glInit(cv);strip(H.seg||16,H.gk===2?1.35:1);upInst();scalp();for(const s of WS)if(!s.on)setLen(s,0);size()}catch(e){}});
 addEventListener('resize',()=>{size();placeTitle()});
